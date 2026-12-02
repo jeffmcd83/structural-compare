@@ -2,11 +2,50 @@
 <title>Structural Heart Comparison Guide</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
 <link rel="preload" href="data/core.json?v=__VER__" as="fetch" crossorigin>
 <style>
-:root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
+:root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db;--gh-bg:#111827;--gh-bg2:#0b1220;--gh-line:#1f2937;--gh-ink:#fff;--gh-mut:#9aa3b2;--gh-acc:#2563eb;--gh-h:56px}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-details.gd{position:relative}details.gd summary{list-style:none;font:inherit;border-radius:8px;padding:8px 14px;background:#1f2937;color:#cbd5e1;cursor:pointer}details.gd summary::-webkit-details-marker{display:none}details.gd[open] summary{background:#2563eb;color:#fff}details.gd ul{position:absolute;z-index:50;top:110%;left:0;min-width:220px;margin:0;padding:6px;list-style:none;background:#111827;border:1px solid #374151;border-radius:8px}details.gd a{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:6px;color:#e5e7eb;text-decoration:none}details.gd a:hover{background:#1f2937}details.gd a.me{background:#2563eb;color:#fff}details.gd small{opacity:.7}
-header{background:#111827;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-header h1{font-size:18px;margin:0}.pass{font-size:11px;color:#9aa3b2;margin-right:auto}
+/* Zone A: sticky top bar (desktop only). Never overflow:hidden — search and Guides dropdowns must be able to escape. */
+.gh-top{position:static;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:8px 18px;background:var(--gh-bg);color:var(--gh-ink);min-height:var(--gh-h);overflow:visible}
+@media(min-width:721px){.gh-top{position:sticky;top:0;flex-wrap:nowrap}}
+.gh-brand{display:flex;align-items:baseline;gap:10px;min-width:0;flex:0 1 auto}
+.gh-brand h1{font-size:18px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gh-brand h1 a{color:#fff;text-decoration:none}
+.gh-meta,.pass{font-size:11px;color:var(--gh-mut);white-space:nowrap}
+.gh-search{flex:1 1 280px;max-width:520px;margin:0 auto 0 8px;position:relative}.gh-search input{width:100%}
+.gh-guides,#gd{position:relative;margin-left:auto;flex:0 0 auto}
+.gh-guides summary,#gd summary{list-style:none;cursor:pointer;border-radius:8px;padding:7px 12px;background:var(--gh-line);color:#cbd5e1;white-space:nowrap}
+.gh-guides summary::-webkit-details-marker,#gd summary::-webkit-details-marker{display:none}
+.gh-guides[open] summary,#gd[open] summary{background:var(--gh-acc);color:#fff}
+.gh-guides ul,#gd ul{position:absolute;right:0;left:auto;top:calc(100% + 6px);z-index:70;width:max-content;min-width:240px;max-width:min(340px,calc(100vw - 16px));margin:0;padding:6px;list-style:none;background:var(--gh-bg);border:1px solid #374151;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4);overflow:auto;max-height:min(70vh,480px)}
+.gh-guides li,#gd li{padding:8px 10px;border-radius:6px;line-height:1.3}
+.gh-guides li a,#gd li a{color:#e5e7eb;text-decoration:none;display:block}
+.gh-guides li a:hover,#gd li a:hover{text-decoration:underline}
+.gh-guides li.cur,#gd li.cur{background:#1e3a8a}
+.gh-guides li.cur a,#gd li.cur a{color:#fff;font-weight:600}
+.gh-guides li.soon,#gd li.soon{color:#6b7280;cursor:default}
+.gh-guides li.soon small,#gd li.soon small{margin-left:6px;font-style:italic}
+header.gh{background:var(--gh-bg2);color:var(--gh-ink)}
+.gh-tabs{display:flex;gap:6px;padding:8px 18px 0;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.gh-tabs :is(a,button){white-space:nowrap;flex:0 0 auto;border:0;border-radius:8px;padding:8px 12px;background:var(--gh-line);color:#cbd5e1;text-decoration:none;font:inherit;cursor:pointer}
+.gh-tabs :is(a,button).on,.gh-tabs [aria-pressed=true],.gh-tabs [aria-current=page]{background:var(--gh-acc);color:#fff}
+.gh-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 18px}
+.gh-scope,.gh-display,.gh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.gh-actions{margin-left:auto}
+.gh-tools label{display:flex;gap:6px;align-items:center;cursor:pointer;color:#e5e7eb}
+@media(max-width:720px){
+ .gh-brand{flex:1 1 0;flex-direction:column;gap:2px;align-items:flex-start}
+ .gh-brand h1{white-space:normal;font-size:17px;overflow:visible}
+ .gh-meta,.pass{white-space:normal}
+ .gh-guides,#gd{margin-left:0}
+ .gh-search{flex:1 1 100%;max-width:none;margin:0;order:3}
+ .gh-actions{margin-left:0}
+ .gh-tools{padding:8px}
+ .gh-top{padding:8px}
+ .gh-tabs{padding:8px 8px 0}
+}
+
+
+
 select,input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}label.tg{display:flex;gap:6px;align-items:center;cursor:pointer}
 .bar{display:flex;flex-wrap:wrap;gap:10px;padding:12px 18px;align-items:flex-start}
 .pk{position:relative;flex:1 1 200px;max-width:280px}.pk input{width:100%}.pk .list{position:absolute;z-index:5;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:8px;max-height:280px;overflow:auto;display:none;box-shadow:0 6px 20px #0002}
@@ -16,9 +55,9 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;te
 tbody.sec tr:nth-child(even) td,tbody.sec tr:nth-child(even) th{background:#fafbfd}tr.d td{background:var(--diff)!important}
 tr.sh th{background:#e8edf5;cursor:pointer;font-size:13px}tr.sh th:before{content:'▾ '}tbody.col tr:not(.sh){display:none}tbody.col tr.sh th:before{content:'▸ '}
 .na{color:var(--mut)}.src{display:inline-block;margin-left:5px;width:16px;height:16px;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-size:10px;text-align:center;line-height:16px;cursor:pointer;vertical-align:middle}
-.pop{position:fixed;z-index:9;max-width:380px;background:#111827;color:#fff;padding:10px 12px;border-radius:8px;font-size:12px;box-shadow:0 8px 24px #0004}.pop a{color:#93c5fd;word-break:break-all}
+.pop{position:fixed;z-index:90;max-width:380px;background:#111827;color:#fff;padding:10px 12px;border-radius:8px;font-size:12px;box-shadow:0 8px 24px #0004}.pop a{color:#93c5fd;word-break:break-all}
 .cat{max-height:5.6em;overflow:auto;font-size:12px}.rc{font-size:12px;margin-top:4px;border-left:3px solid #ef4444;padding-left:6px}
-.view{display:inline-flex}body.dsk main{overflow:auto;max-height:calc(100vh - 40px);padding:0;margin:0 18px 40px;border-radius:10px}body.dsk table{min-width:880px;overflow:visible;border-radius:0}body.dsk th.a{width:200px;position:sticky;left:0;z-index:2;background:#fff}body.dsk thead th{position:sticky;top:0;z-index:3;background:#fff;box-shadow:0 1px 0 var(--line)}body.dsk thead th.a{z-index:4}body.dsk tr.sh th{position:sticky;left:0}@media(max-width:720px){body.stk table,body.stk tbody,body.stk tr,body.stk td,body.stk th{display:block;width:100%!important}body.stk tr.sh th{position:sticky;top:0}body.stk td:before{content:attr(data-v);display:block;font-size:11px;color:var(--mut)}body.cmp th,body.cmp td{padding:5px 6px;font-size:12px}body.cmp th.a{width:30%}}
+.view{display:inline-flex}body.dsk main{overflow:auto;max-height:calc(100vh - 40px - var(--gh-h));padding:0;margin:0 18px 40px;border-radius:10px}body.dsk table{min-width:880px;overflow:visible;border-radius:0}body.dsk th.a{width:200px;position:sticky;left:0;z-index:2;background:#fff}body.dsk thead th{position:sticky;top:0;z-index:3;background:#fff;box-shadow:0 1px 0 var(--line)}body.dsk thead th.a{z-index:4}body.dsk tr.sh th{position:sticky;left:0}@media(max-width:720px){body.stk table,body.stk tbody,body.stk tr,body.stk td,body.stk th{display:block;width:100%!important}body.stk tr.sh th{position:sticky;top:0}body.stk td:before{content:attr(data-v);display:block;font-size:11px;color:var(--mut)}body.cmp th,body.cmp td{padding:5px 6px;font-size:12px}body.cmp th.a{width:30%}}
 .slot{background:#fafafa!important;border-left:1px dashed var(--line)}button.add{padding:4px 8px;font-size:12px;cursor:pointer;background:#eef2ff;border-color:#c7d2fe;color:#1d4ed8}.empty{padding:40px;text-align:center;color:var(--mut)}
 .pk .vend{font-weight:700;font-size:13px;margin-bottom:4px;border-top:3px solid #475569;padding-top:4px}.pk[data-v="Edwards"] .vend{border-top-color:#b91c1c}.pk[data-v="Medtronic"] .vend{border-top-color:#1d4ed8}.pk[data-v="Abbott"] .vend{border-top-color:#0ea5e9}.pk[data-v="Boston Scientific"] .vend{border-top-color:#0f766e}.pk .vend small{font-weight:400;color:var(--mut)}.pk select{width:100%}.pk .x{top:4px;bottom:auto;right:0;font-size:12px}small.vh{font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#475569}
 @media(max-width:720px){.bar{padding:8px;gap:8px}.pk{flex:1 1 calc(50% - 8px);max-width:none}}
@@ -28,12 +67,23 @@ tr.sh td{background:#e8edf5;cursor:pointer}tr.sh th.a{color:inherit;font-weight:
 @media(max-width:720px){#cat{min-width:0;width:auto;max-width:100%;flex:0 1 auto;font-size:14px;font-weight:400;padding:6px 8px}}
 #q{width:220px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}.qw{position:relative}#qr{position:absolute;top:100%;left:0;z-index:50;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px #0003;width:min(420px,92vw);max-height:60vh;overflow:auto;margin-top:4px}#qr[hidden]{display:none}#qr .g{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;padding:8px 12px 2px}#qr button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 12px;font:inherit;cursor:pointer;color:var(--ink)}#qr button:hover,#qr button.on{background:#eef3ff}#qr small{color:var(--mut)}#qr .no{padding:10px 12px;color:var(--mut)}
 #cpb{padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:#fff;font:inherit;cursor:pointer}body.cpm #cpb{background:var(--acc);color:#fff;border-color:var(--acc)}body.cpm #pk,body.cpm #m{display:none}#cp{max-width:1000px;margin:16px auto;padding:0 18px}#cp[hidden]{display:none}#cpsel{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);max-width:100%}.cpc{background:#fff;border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}.cpc h3{margin:0;padding:10px 14px;font-size:14px;background:#eef1f6}.cpi{padding:10px 14px;border-top:1px solid var(--line)}.cpi:first-of-type{border-top:0}.cpi .d{font-size:12px;color:#5b6474;margin-top:4px;word-break:break-word}.cpi .d a{color:var(--acc)}.ns{padding:10px 14px;color:#8a5a00;font-style:italic}.cpn{font-size:12px;color:#5b6474;margin:6px 0}
-#qr{right:0;left:auto}@media(max-width:720px){#qr{left:0;right:auto}.qw{flex:1 1 100%}#q{width:100%;font-size:16px}#cp{padding:0 8px}.cpc h3{font-size:13px}}
-.pk.hit{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:1px 6px;border-radius:9px;vertical-align:1px;margin-right:4px}.tl{background:#e8eefc;color:#2a4fa8}.ts{background:#eaf6ee;color:#1f7a45}.cpi.stu .d a{color:#1f7a45}</style></head><body class="cmp">
-<header><h1>Structural Heart Comparison Guide</h1><span class="pass">Preview · pass __PASS__ · built __BUILT__</span><details class="gd" id="gd" hidden><summary>Guides ▾</summary><ul id="gdl"></ul></details>
-<span class="qw"><input id="q" type="search" placeholder="Search devices (e.g. S3UR, FX+)" aria-label="Search devices" autocomplete="off"><div id="qr" hidden role="listbox"></div></span><button id="cpb" type="button" aria-pressed="false">Compatibility</button><select id="cat" aria-label="Therapy and device category"></select><select id="vp" aria-label="Valve position" hidden><option value="">All valve positions</option><option>Supra-annular</option><option>Intra-annular</option></select>
-<label class="tg"><input type="checkbox" id="diff"> Differences only</label>
-<span class="view"><select id="vw" aria-label="View"><option value="cmp">Compact</option><option value="stk">Stacked</option><option value="dsk">Desktop</option></select></span></header>
+#qr{left:0;right:auto;z-index:80}@media(max-width:720px){#qr{left:0;right:auto}.qw{flex:1 1 100%}#q{width:100%;font-size:16px}#cp{padding:0 8px}.cpc h3{font-size:13px}}
+.pk.hit{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:1px 6px;border-radius:9px;vertical-align:1px;margin-right:4px}.tl{background:#e8eefc;color:#2a4fa8}.ts{background:#eaf6ee;color:#1f7a45}.cpi.stu .d a{color:#1f7a45}.gh-search #q{width:100%}.gh-tools #cat{max-width:100%}
+@media(min-width:721px){#vp{width:190px}#vp[hidden]{display:block;visibility:hidden}.gh-scope{min-width:calc(260px + 190px + 8px)}body.cmp main{overflow-x:auto}body.cmp table{table-layout:auto}body.cmp th.a{width:200px;min-width:160px}body.cmp thead th:not(.a),body.cmp td{min-width:176px;padding:10px 14px}}
+</style></head><body class="cmp">
+<div class="gh-top">
+ <div class="gh-brand"><h1>Structural Heart Comparison Guide</h1><span class="pass gh-meta">Preview · pass __PASS__ · built __BUILT__</span></div>
+ <div class="gh-search qw"><input id="q" type="search" placeholder="Search devices (e.g. S3UR, FX+)" aria-label="Search devices" autocomplete="off"><div id="qr" hidden role="listbox"></div></div>
+ <details class="gh-guides" id="gd" hidden><summary aria-label="All comparison guides">Guides ▾</summary><ul id="gdl" role="list"></ul></details>
+</div>
+<header class="gh">
+ <div class="gh-tools">
+  <div class="gh-scope"><select id="cat" aria-label="Therapy and device category"></select><select id="vp" aria-label="Valve position" hidden><option value="">All valve positions</option><option>Supra-annular</option><option>Intra-annular</option></select></div>
+  <div class="gh-display"><span class="view"><select id="vw" aria-label="View"><option value="cmp">Compact</option><option value="stk">Stacked</option><option value="dsk">Desktop</option></select></span>
+   <label class="tg"><input type="checkbox" id="diff"> Differences only</label></div>
+  <div class="gh-actions"><button id="cpb" type="button" aria-pressed="false">Compatibility</button></div>
+ </div>
+</header>
 <section id="cp" hidden><label for="cpsel"><b>Compatibility for</b></label> <select id="cpsel" aria-label="Device for compatibility"></select><p class="cpn">Only compatibility stated in a document (IFU, SSED or manufacturer page) is shown, each with document, page and URL. Nothing is inferred. Generic requirements (e.g. “0.035 in guidewire”) are shown as written; no brand is implied.</p><div id="cpp"></div></section><div class="bar" id="pk"></div><main id="m"><div class="empty">Loading…</div></main>
 <script>
 const $=s=>document.querySelector(s);let D,RC=null,sel=[],collapsed={};
@@ -119,4 +169,4 @@ function initX(h){fillCp();$('#cpb').onclick=()=>toggleCp(!document.body.classLi
  $('#qr').onclick=e=>{const b=e.target.closest('button');if(b)pick(b.dataset.c,b.dataset.m)};
  document.addEventListener('click',e=>{if(!e.target.closest('.qw'))$('#qr').hidden=true});
  if(h.get('cp')&&D.compat[h.get('cp')])toggleCp(true,h.get('cp'))}
-</script><script>fetch('data/guides.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.guides||!d.guides.length)return;const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));document.getElementById('gdl').innerHTML=d.guides.map(g=>{const live=g.status==='live'&&g.url,u=live?g.url:g.preview_url,me=g.id===d.self,n=e(g.title||g.name||g.id);return u?`<li><a href="${e(u)}"${me?' class="me" aria-current="page"':''}>${n}${live?'':' <small>preview</small>'}</a></li>`:`<li><a aria-disabled="true" style="opacity:.5;pointer-events:none">${n} <small>coming soon</small></a></li>`}).join('');document.getElementById('gd').hidden=false}).catch(()=>{})</script></body></html>
+</script><script>fetch('data/guides.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.guides||!d.guides.length)return;const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));document.getElementById('gdl').innerHTML=d.guides.map(g=>{const live=g.status==='live'&&g.url,u=live?g.url:g.preview_url,me=g.id===d.self,n=e(g.title||g.name||g.id);return u?`<li${me?' class="cur"':''}><a href="${e(u)}"${me?' class="me" aria-current="page"':''}>${n}${live?'':' <small>preview</small>'}</a></li>`:`<li><a aria-disabled="true" style="opacity:.5;pointer-events:none">${n} <small>coming soon</small></a></li>`}).join('');document.getElementById('gd').hidden=false}).catch(()=>{})</script></body></html>
