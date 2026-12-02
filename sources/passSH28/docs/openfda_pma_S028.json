@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-11-23",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 1
+    }
+  },
+  "results": [
+    {
+      "pma_number": "P220003",
+      "supplement_number": "S028",
+      "applicant": "Edwards Lifesciences, LLC",
+      "street_1": "One Edwards Way",
+      "street_2": "",
+      "city": "Irvine",
+      "state": "CA",
+      "zip": "92614",
+      "zip_ext": "",
+      "generic_name": "Mitral valve repair devices",
+      "trade_name": "PASCAL Ace with Capture Clarity Valve Repair System  MR Implant System",
+      "product_code": "NKM",
+      "advisory_committee": "CV",
+      "advisory_committee_description": "Cardiovascular",
+      "supplement_type": "Normal 180 Day Track",
+      "supplement_reason": "Change Design/Components/Specifications/Material",
+      "expedited_review_flag": "N",
+      "date_received": "2026-03-27",
+      "decision_date": "2026-09-23",
+      "docket_number": "",
+      "decision_code": "APPR",
+      "ao_statement": "Approval for the PASCAL Ace with Capture Clarity Valve Repair System.",
+      "openfda": {
+        "registration_number": [
+          "2135147",
+          "2011171",
+          "3007063218",
+          "3009420598",
+          "3020950818",
+          "3005102565",
+          "3007113487",
+          "2015691",
+          "3004091615",
+          "3005941719",
+          "3017298588",
+          "3005070406",
+          "1721676",
+          "3008500478",
+          "2024311",
+          "3019807891",
+          "2939561",
+          "3002807314",
+          "3015807001"
+        ],
+        "fei_number": [
+          "2011171",
+          "3007063218",
+          "3009420598",
+          "3020950818",
+          "3005102565",
+          "3007113487",
+          "2015691",
+          "3004091615",
+          "1713910",
+          "3004635528",
+          "3005334138",
+          "3017298588",
+          "3005070406",
+          "1721676",
+          "3002807111",
+          "2024311",
+          "3019807891",
+          "3002807314",
+          "3015807001"
+        ],
+        "device_name": "Mitral Valve Repair Devices",
+        "medical_specialty_description": "Unknown",
+        "regulation_number": "",
+        "device_class": "3"
+      }
+    }
+  ]
+}

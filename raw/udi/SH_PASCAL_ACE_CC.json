@@ -1,0 +1,32 @@
+[
+{
+"brand_name": "PASCAL Ace with Capture Clarity Valve Repair System",
+"version_or_model_number": "30000ACEMR",
+"catalog_number": "30000ACEMRA",
+"company_name": "Edwards Lifesciences LLC",
+"device_description": "PASCAL ACE WITH CAPTURE CLARITY - MR IMPLANT SYSTEM",
+"identifiers": [
+{
+"id": "00690103221664",
+"type": "Primary",
+"issuing_agency": "GS1"
+}
+],
+"premarket_submissions": [
+{
+"submission_number": "P220003",
+"supplement_number": "000"
+}
+],
+"product_codes": [
+{
+"code": "NKM",
+"name": "Mitral Valve Repair Devices"
+}
+],
+"device_sizes": [],
+"mri_safety": "MR Conditional",
+"publish_date": "2026-09-24",
+"_source": "AccessGUDID lookup API DI 00690103221664 (openFDA UDI had no record on 2026-12-02)"
+}
+]

@@ -109,6 +109,7 @@ SH={
 "MitraClip G5":("SH_MitraClip",r"(?i)mitraclip",r"G5 Delivery System",None,"Mitral TEER"),
 "PASCAL Precision (PASCAL implant)":("SH_PASCAL_Edwards",r"PASCAL",r"PRECISION SYSTEM . IMPLANT SYSTEM",None,"Mitral TEER"),
 "PASCAL Precision (PASCAL Ace implant)":("SH_PASCAL_Edwards",r"PASCAL",r"ACE IMPLANT",None,"Mitral TEER"),
+"PASCAL Ace with Capture Clarity (MR implant system)":("SH_PASCAL_ACE_CC",r"PASCAL Ace with Capture Clarity",None,None,"Mitral TEER"),
 "PASCAL Precision T-TEER (PASCAL implant)":("SH_PASCAL_Edwards",r"PASCAL",r"PRECISION SYSTEM . IMPLANT SYSTEM",None,"Tricuspid TEER"),
 "PASCAL Precision T-TEER (PASCAL Ace implant)":("SH_PASCAL_Edwards",r"PASCAL",r"ACE IMPLANT",None,"Tricuspid TEER"),
 "TriClip G4":("SH_TriClip",r"^TriClip™$",r"G4 Delivery",None,"Tricuspid TEER"),
