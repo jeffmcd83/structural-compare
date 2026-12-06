@@ -1,7 +1,7 @@
 #!/bin/bash
 # usage: publish.sh NN
 set -e; cd /workspace/structural-specs; P=$1
-SITE_URL=${SITE_URL:-https://structural.cardiocrossreference.com/}; REMOTE=https://github.com/jeffmcd83/structural-compare.git; git remote get-url origin >/dev/null 2>&1 || git remote add origin $REMOTE
+SITE_URL=${SITE_URL:-https://sh.cardiocrossreference.com/}; REMOTE=https://github.com/jeffmcd83/structural-compare.git; git remote get-url origin >/dev/null 2>&1 || git remote add origin $REMOTE
 python3 build_master.py >/dev/null; sed -i "s/'pass':'[0-9a-z]*'/'pass':'$P'/" app/build.py; python3 app/build.py
 # Deploy gate: page errors / empty render / bad data / crash => stop here, nothing committed or pushed
 python3 tools/site_gate.py site "" preview/ || { echo "ABORT: deploy gate failed — nothing pushed"; exit 1; }

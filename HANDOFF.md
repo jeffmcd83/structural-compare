@@ -1,6 +1,5 @@
 # HANDOFF — Structural Heart (TAVI/TEER) guide
-Live (until Jeff approves a root cutover): https://jeffmcd83.github.io/structural-compare/
-Planned domain: https://structural.cardiocrossreference.com/  (preview: https://structural.cardiocrossreference.com/preview/). As of 2026-12-06 the new hostname has no public DNS and this repo has no `main` branch; GitHub Pages still serves gh-pages. Root still needs Jeff's explicit OK.
+Live: https://sh.cardiocrossreference.com/  (preview: https://sh.cardiocrossreference.com/preview/). GitHub Pages source is branch gh-pages, folder /. Cloudflare auto-deploys that branch. github.io remains up but must not be used in regenerated pages.
 Written 2026-10-14; hosting note updated 2026-12-06.
 
 ## How it's built

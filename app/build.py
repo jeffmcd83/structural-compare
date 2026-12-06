@@ -1,6 +1,6 @@
 import json,csv,os,hashlib,re,datetime,collections
 R='/workspace/structural-specs/';OUT=R+'site/preview'
-LIVE_URL='https://structural.cardiocrossreference.com/'
+LIVE_URL='https://sh.cardiocrossreference.com/'
 PREVIEW_URL=LIVE_URL+'preview/'
 os.makedirs(OUT+'/data',exist_ok=True)
 rows=list(csv.DictReader(open(R+'structural-specs-verified.csv')));prov=json.load(open(R+'provenance.json'))
