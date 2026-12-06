@@ -9,12 +9,12 @@ with sync_playwright() as p:
     for t,cats in groups:
       pg.select_option('#cat',cats[0]);pg.wait_for_timeout(400)
       print(n,t,'->',cats)
-      for v in ['cmp','stk','dsk']:
-        pg.select_option('#vw',v);pg.wait_for_timeout(300)
-        for i in range(min(2,pg.locator('.pk select').count())):
-          o=pg.eval_on_selector_all(f'.pk select[data-i="{i}"] option','e=>e.map(x=>x.value).filter(Boolean)')
-          if o: pg.select_option(f'.pk select[data-i="{i}"]',o[-1]);pg.wait_for_timeout(300)
+      for v in ['compact','stacked','table']:
+        pg.select_option('#view',v);pg.wait_for_timeout(300)
+        for i in range(min(2,pg.locator('#hd .dsel').count())):
+          o=pg.eval_on_selector_all(f'#hd .dsel[data-i="{i}"] option','e=>e.map(x=>x.value).filter(Boolean)')
+          if o: pg.select_option(f'#hd .dsel[data-i="{i}"]',o[-1]);pg.wait_for_timeout(300)
         rows=pg.locator('table tr:visible').count()
         print('  ',v,'rows',rows)
-        if t!='Coronary': pg.screenshot(path=f'/workspace/structural-specs/app/{T}-{t.replace(" ","_")}-{v}-{n}.png',full_page=(v!='dsk'))
+        if t!='Coronary': pg.screenshot(path=f'/workspace/structural-specs/app/{T}-{t.replace(" ","_")}-{v}-{n}.png',full_page=(v!='table'))
   print('errors',errs)

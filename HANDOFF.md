@@ -8,6 +8,9 @@ Written 2026-10-14; hosting note updated 2026-12-06.
 - **Hosting:** GitHub Pages from branch `gh-pages`, which is a `git subtree split` of the `site/` folder on `master`. Root = live, `/preview/` = preview.
 - **Offline:** `site/sw.js` (cache `sh-live-…`, network-first with cache fallback) + `site/manifest.webmanifest`.
 
+## View modes (sh32)
+One integrated table inside `.wrap`; `#view` = Table / Compact / Stacked (CRM order). Default Compact under 600px else Table; explicit choice goes in the hash as `&v=t|c|s`. Device selection is the dropdown in each column header (`#hd .dsel`); no selector grid. Tests: `tools/tview.py` (wired into `tui.py`), `tsticky.py` scrolls `.wrap`.
+
 ## Data rules
 Verified sources only, naming the exact model/catalog number; every value links to its source; blanks stay blank; conflicts are logged, never overwritten. See STANDING_DECISIONS.md.
 

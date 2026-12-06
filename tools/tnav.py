@@ -21,9 +21,9 @@ with sync_playwright() as p:
     if not pg.locator('#vp').is_visible(): bad.append((n,'vp hidden on TAVI valves'))
     # new deep link round-trip
     pg.select_option('#cat','LAAO device');pg.wait_for_timeout(500)
-    o=pg.eval_on_selector_all('.pk select[data-i="0"] option','e=>e.map(x=>x.value).filter(Boolean)');pg.select_option('.pk select[data-i="0"]',o[-1]);pg.wait_for_timeout(400)
+    o=pg.eval_on_selector_all('#hd .dsel[data-i="0"] option','e=>e.map(x=>x.value).filter(Boolean)');pg.select_option('#hd .dsel[data-i="0"]',o[-1]);pg.wait_for_timeout(400)
     h=pg.evaluate('location.hash');pg2=ctx.new_page();pg2.goto(U+h);pg2.wait_for_timeout(2000)
-    if pg2.input_value('#cat')!='LAAO device' or pg2.input_value('.pk select[data-i="0"]')!=o[-1]: bad.append((n,'deep link',h))
+    if pg2.input_value('#cat')!='LAAO device' or pg2.input_value('#hd .dsel[data-i="0"]')!=o[-1]: bad.append((n,'deep link',h))
     if pg2.locator('#vp').is_visible(): bad.append((n,'vp visible on LAAO'))
     # old URLs
     for old,exp_c,exp_m in [('#t=LAAO','LAAO device',None),('#t=Mitral%20TEER','Mitral TEER',None),
@@ -32,7 +32,7 @@ with sync_playwright() as p:
       pg3=ctx.new_page();pg3.goto(U+old);pg3.wait_for_timeout(2000);c=pg3.input_value('#cat')
       if c!=exp_c: bad.append((n,'old url',old,c))
       if exp_m:
-        got={pg3.eval_on_selector(f'.pk:nth-child({i+1})','e=>e.dataset.v'):pg3.input_value(f'.pk select[data-i="{i}"]') for i in range(pg3.locator('.pk').count())}
+        got={pg3.eval_on_selector(f'#hd th.dh[data-i="{i}"]','e=>e.dataset.v'):pg3.input_value(f'#hd .dsel[data-i="{i}"]') for i in range(pg3.locator('#hd th.dh').count())}
         for k,v in exp_m.items():
           if got.get(k)!=v: bad.append((n,'old url models',old,got))
       pg3.close()

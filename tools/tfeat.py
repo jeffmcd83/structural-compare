@@ -2,7 +2,7 @@
 import sys,json,urllib.request
 from playwright.sync_api import sync_playwright
 U=sys.argv[1];bad=[];errs=[]
-D=json.loads(urllib.request.urlopen(U+'data/core.json').read())
+D=json.loads(urllib.request.urlopen(urllib.request.Request(U+'data/core.json',headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'})).read())
 CASES=[('S3UR','TAVI valve','SAPIEN 3 Ultra RESILIA','Edwards'),('FX+','TAVI valve','Evolut FX+','Medtronic'),('flx pro','LAAO device','WATCHMAN FLX Pro','Boston Scientific'),('Amulet','LAAO device','Amplatzer Amulet','Abbott'),('proglide','Large-bore closure','Perclose ProGlide','Abbott'),('TriClip G4','Tricuspid TEER','TriClip G4','Abbott')]
 with sync_playwright() as p:
   b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
@@ -13,7 +13,7 @@ with sync_playwright() as p:
       first=pg.eval_on_selector('#qr','e=>{const b=e.querySelector("button");return b&&[b.dataset.m,e.hidden,e.querySelector(".g").textContent]}')
       if not first or first[0]!=m or first[1]: bad.append((n,q,'first hit',first));continue
       pg.click('#qr button >> nth=0');pg.wait_for_timeout(300)
-      got=pg.evaluate('s=>[document.querySelector("#cat").value,(document.querySelector(`.pk[data-v="${s}"] select`)||{}).value,location.hash]',s)
+      got=pg.evaluate('s=>[document.querySelector("#cat").value,(document.querySelector(`#hd th.dh[data-v="${s}"] select`)||{}).value,location.hash]',s)
       if got[0]!=c or got[1]!=m: bad.append((n,q,'pick',got))
     pg.goto('about:blank');pg.goto(U+'#');pg.wait_for_timeout(1500);pg.fill('#q','Edwards');pg.wait_for_timeout(200)
     gs=pg.eval_on_selector_all('#qr .g','a=>a.map(x=>x.textContent)')
