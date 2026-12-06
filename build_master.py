@@ -133,5 +133,12 @@ FIELDS=['therapy','category','manufacturer','model','family','generation','fda_a
 FIELDS=list(dict.fromkeys(FIELDS))
 with open('structural-specs-verified.csv','w',newline='') as f:
     w=csv.DictWriter(f,FIELDS);w.writeheader();[w.writerow({k:r.get(k,'') for k in FIELDS}) for r in rows]
-SPEC={c:SPEC[c] for c in set(CAT.values())};json.dump(SPEC,open('spec_by_cat.json','w'));json.dump(THER,open('therapy_by_cat.json','w'))
+SPEC={c:SPEC[c] for c in set(CAT.values())}
+def _dump_if_changed(path,obj):
+    try:
+        if json.load(open(path))==obj: return
+    except Exception:
+        pass
+    json.dump(obj,open(path,'w'))
+_dump_if_changed('spec_by_cat.json',SPEC);_dump_if_changed('therapy_by_cat.json',THER)
 for r in rows: r={k:r.get(k,'') for k in FIELDS};print(r['category'][:12],'|',r['model'][:30],'|',r['manufacturer'][:25],r['n_skus'],r['fda_submission'][:30],r['diameters_mm'][:40],r['french_sizes'][:30],r['length_cm'][:30],r['wire_diameter_in'][:20])

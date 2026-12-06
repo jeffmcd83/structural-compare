@@ -1,7 +1,7 @@
 import json,csv,os,hashlib,re,datetime,collections
 R='/workspace/structural-specs/';OUT=R+'site/preview'
-LIVE_URL='https://sh.cardiocrossreference.com/'
-PREVIEW_URL=LIVE_URL+'preview/'
+LIVE_URL='https://sh.cardiocrossreference.com'
+PREVIEW_URL=LIVE_URL+'/preview/'
 os.makedirs(OUT+'/data',exist_ok=True)
 rows=list(csv.DictReader(open(R+'structural-specs-verified.csv')));prov=json.load(open(R+'provenance.json'))
 rec=list(csv.DictReader(open(R+'structural-recalls.csv')));SPEC=json.load(open(R+'spec_by_cat.json'))
@@ -59,7 +59,7 @@ for o in out:
 STUDY=collections.defaultdict(lambda:collections.defaultdict(list))
 for x in csv.DictReader(open(R+'sources/passSH11/study.csv')):STUDY[x['model']][x['field']].append([x['accessory'],x['quote'],x['citation'],x['url'],x['pmid'],x['doi']])
 COMPAT={m:{'label':c,'study':dict(STUDY.get(m,{}))} for m,c in COMPAT.items()}
-core={'compat':COMPAT,'rows':out,'sect':SECT,'ther':{c:THER.get(c,'Coronary') for c in SECT},'labels':{f:LAB(f) for f in F},'ps':PS,'suporder':SUPORDER,'built':datetime.date.today().isoformat(),'pass':'sh30'}
+core={'compat':COMPAT,'rows':out,'sect':SECT,'ther':{c:THER.get(c,'Coronary') for c in SECT},'labels':{f:LAB(f) for f in F},'ps':PS,'suporder':SUPORDER,'built':datetime.date.today().isoformat(),'pass':'sh31'}
 def dump(n,o):
     s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(f'{OUT}/data/{n}','w').write(s);return s
 a=dump('core.json',core);b=dump('recalls.json',RC)
@@ -84,3 +84,29 @@ if _me['id'] in _ids: _g=[({**x,**{k:v for k,v in _me.items() if k not in('url',
 else: _g=_g+[_me]
 open(OUT+'/data/guides.json','w').write(json.dumps({'guides':_g,'self':_me['id'],'shared':_p.exists()},ensure_ascii=False))
 print('guides menu entries',len(_g),'shared file' if _p.exists() else '(guides.json not found; own entry only)')
+
+# Bake Guides links into the page (CRM-style) so the menu is visible even if guides.json fails to fetch.
+def _esc(s):
+    return str(s).replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('"','&quot;')
+_items=[]
+for g in _g:
+    live=g.get('status')=='live' and g.get('url')
+    u=live or g.get('preview_url') or ''
+    if u: u=u.rstrip('/') if live else u  # live self-URLs have no trailing slash; preview_url keeps /preview/
+    me=g.get('id')==_me['id']
+    n=_esc(g.get('title') or g.get('name') or g.get('id'))
+    if u:
+        cls=' class="cur"' if me else ''
+        ac=' class="me" aria-current="page"' if me else ''
+        _items.append(f'<li{cls}><a href="{_esc(u)}"{ac}>{n}</a></li>')
+    else:
+        _items.append(f'<li class="soon">{n} <small>coming soon</small></li>')
+_idx=open(OUT+'/index.html').read().replace('__GUIDES__',''.join(_items)).replace('__PASS__',core['pass'])
+open(OUT+'/index.html','w').write(_idx)
+
+# Apple touch icon (180x180) from repo icons/
+import shutil
+_icon=pathlib.Path(R+'icons/apple-touch-icon.png')
+if _icon.exists():
+    pathlib.Path(OUT+'/icons').mkdir(exist_ok=True)
+    shutil.copy(_icon, OUT+'/icons/apple-touch-icon.png')

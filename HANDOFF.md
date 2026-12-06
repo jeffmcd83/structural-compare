@@ -1,5 +1,5 @@
 # HANDOFF — Structural Heart (TAVI/TEER) guide
-Live: https://sh.cardiocrossreference.com/  (preview: https://sh.cardiocrossreference.com/preview/). GitHub Pages source is branch gh-pages, folder /. Cloudflare auto-deploys that branch. github.io remains up but must not be used in regenerated pages.
+Live: https://sh.cardiocrossreference.com  (preview: https://sh.cardiocrossreference.com/preview/). GitHub Pages source is branch gh-pages, folder /. Cloudflare auto-deploys that branch. github.io remains up but must not be used in regenerated pages.
 Written 2026-10-14; hosting note updated 2026-12-06.
 
 ## How it's built
