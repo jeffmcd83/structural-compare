@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Structural Heart Comparison Guide</title><link rel="canonical" href="https://sh.cardiocrossreference.com/preview/"><meta property="og:url" content="https://sh.cardiocrossreference.com/preview/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="Structural Heart Comparison Guide"><meta name="apple-mobile-web-app-title" content="Structural"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
-<link rel="preload" href="data/core.json?v=57cc6e13" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=eb9a263e" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db;--gh-bg:#111827;--gh-bg2:#0b1220;--gh-line:#1f2937;--gh-ink:#fff;--gh-mut:#9aa3b2;--gh-acc:#2563eb;--gh-h:56px}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;-webkit-font-smoothing:antialiased}#gd{position:relative;display:inline-block;margin:0 8px;font-size:13px}
@@ -46,7 +46,7 @@ header.gh{background:var(--gh-bg2);color:var(--gh-ink)}
 
 
 
-select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;cursor:pointer}label.tg{display:flex;gap:6px;align-items:center;cursor:pointer}
+select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}label.tg{display:flex;gap:6px;align-items:center;cursor:pointer}
 .bar{display:flex;flex-wrap:wrap;gap:10px;padding:12px 18px;align-items:flex-start}
 .pk{position:relative;flex:1 1 200px;max-width:280px}.pk input{width:100%}.pk .list{position:absolute;z-index:5;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:8px;max-height:280px;overflow:auto;display:none;box-shadow:0 6px 20px #0002}
 .pk .list div{padding:7px 10px;cursor:pointer}.pk .list div:hover{background:#eef2ff}.pk .list .dis{color:#aaa;cursor:not-allowed;background:#f6f6f6}.pk .list small{color:var(--mut)}.pk .x{position:absolute;right:6px;top:6px;border:0;background:none;cursor:pointer;color:var(--mut)}
@@ -88,7 +88,7 @@ footer{padding:16px;text-align:center;color:#667;font-size:12px}
 <script>
 const $=s=>document.querySelector(s);let D,RC=null,sel=[],collapsed={};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-fetch('data/core.json?v=57cc6e13').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='Preview · pass '+d.pass+' · built '+d.built;const _ft=document.getElementById('ft');if(_ft)_ft.textContent='Preview · Dataset pass '+d.pass+' · built '+d.built;
+fetch('data/core.json?v=eb9a263e').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='Preview · pass '+d.pass+' · built '+d.built;const _ft=document.getElementById('ft');if(_ft)_ft.textContent='Preview · Dataset pass '+d.pass+' · built '+d.built;
  const cats=Object.keys(d.sect).filter(c=>d.rows.some(r=>r.category===c));
  const h=new URLSearchParams(location.hash.slice(1));let c0=h.get('c')&&cats.includes(h.get('c'))?h.get('c'):null;
  if(!c0&&h.get('t')){const g=ORDER.find(([t])=>t===h.get('t'));c0=g&&g[1].map(x=>x[0]).find(x=>cats.includes(x))||null}  // old therapy-only links
@@ -134,7 +134,7 @@ function render(){const c=$('#cat').value,S=sel.filter(Boolean);if(!document.bod
  $('#m').innerHTML='<div class="wrap">'+h+'</table></div>'+(S.length?'':'<div class="empty">All slots empty — pick a product under any supplier above.</div>');
  document.querySelectorAll('tr.sh').forEach(t=>t.onclick=()=>{const n=t.parentNode.dataset.s;collapsed[n]=!collapsed[n];t.parentNode.classList.toggle('col')});
  document.querySelectorAll('button.add').forEach(b=>b.onclick=()=>{const i=document.querySelector(`.pk select[data-i="${b.dataset.i}"]`);i.scrollIntoView({block:'center'});i.focus();try{i.showPicker()}catch(_){}});
- if(!RC&&S.some(s=>s.recalls&&s.recalls!=='0 matched'))fetch('data/recalls.json?v=57cc6e13').then(r=>r.json()).then(x=>{RC=x;render()})}
+ if(!RC&&S.some(s=>s.recalls&&s.recalls!=='0 matched'))fetch('data/recalls.json?v=eb9a263e').then(r=>r.json()).then(x=>{RC=x;render()})}
 document.addEventListener('click',e=>{document.querySelectorAll('.pop').forEach(p=>p.remove());const b=e.target.closest('.src');if(!b)return;const [t,u]=D.ps[b.dataset.p];const p=document.createElement('div');p.className='pop';
  p.innerHTML=esc(t)+(u?`<br><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`:'');document.body.appendChild(p);const r=b.getBoundingClientRect();p.style.left=Math.max(8,Math.min(innerWidth-390,r.left))+'px';p.style.top=(r.bottom+6)+'px';e.stopPropagation()});
 $('#cat').onchange=()=>setCat();MQ.addEventListener('change',()=>{const v=$('#cat').value;fillCats([...$('#cat').options].map(o=>o.value));$('#cat').value=v});$('#vp').onchange=()=>setCat();$('#diff').onchange=render;$('#vw').onchange=e=>{document.body.className=e.target.value;try{localStorage.setItem('sh-view',e.target.value)}catch(_){}};(()=>{let v;try{v=localStorage.getItem('sh-view')}catch(_){}if(['cmp','stk','dsk'].includes(v)){$('#vw').value=v;document.body.className=v}})();
