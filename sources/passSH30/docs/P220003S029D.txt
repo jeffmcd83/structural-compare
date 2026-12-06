@@ -1,0 +1,2806 @@
+PASCAL Precision Transcatheter Valve Repair System
+Body
+
+
+
+
+Instructions for Use
+
+
+The PASCAL Precision transcatheter valve repair system includes (herein referred to as the PASCAL Precision system):
+
+
+              Model                                                                   Device
+              20000IS               PASCAL Precision system - implant system
+             20000ISM               PASCAL Precision system - PASCAL Ace implant system
+             20000GS                PASCAL Precision system - guide sheath
+
+
+The PASCAL Precision system is compatible with the following single-use accessories:
+
+
+              Model                                                                  Device
+              10000T               PASCAL system - table
+             20000ST               PASCAL system - stabilizer rail system
+             10500SZ               Edwards stabilizer set
+
+
+The PASCAL Precision system is compatible with the following reusable accessories:
+
+
+              Model                                                                  Device
+             10000UP               Edwards reusable platform
+             10000PT              Edwards reusable plate
+             10000CR              Edwards reusable cradle
+             10500RL               Edwards reusable rail
+             10500EX              Edwards reusable rail extension
+          TRAY10500RL             Edwards rail tray
+
+
+
+       Edwards, Edwards Lifesciences, the stylized E logo, CLASP, CLASP II, Edwards PASCAL, Edwards PASCAL Precision, PASCAL, PASCAL Ace,
+       and PASCAL Precision are trademarks of Edwards Lifesciences Corporation. All other trademarks are the property of their respective
+       owners.
+
+
+                                                                          1
+   Implant System
+    The implant system consists of the steerable catheter (outermost layer), the implant catheter (innermost layer),
+    and the implant (hereinafter refers to implants from model 20000IS and model 20000ISM). The implant system
+    percutaneously delivers the implant to the native valve via a femoral vein access.
+   PASCAL Implant (Figures 1-3)
+    The implant is deployed and secured to the leaflets of the native valve, acting as a filler in the regurgitant orifice.
+    The primary components of the implant are the spacer, paddles, and clasps constructed from nitinol and covered
+    in polyethylene terephthalate. The 20000IS implant also comprises a titanium nut and bolt, PEEK bushing, and a
+    silicone seal. The 20000ISM implant also comprises a titanium nut, bolt, distal and proximal plate, and a silicone
+    seal and is a smaller size implant.
+    The implant has four main paddle positions: elongated, closed, leaflet-capture-ready, and leaflet-captured.
+   Implant Catheter (Figure 4)
+    The implant is provided attached to the implant catheter by sutures and a threaded shaft. The implant catheter
+    controls the deployment of the implant. The four primary controls are the clasp sliders, the paddle knob, the
+    implant release knob, and the suture locks. The clasp sliders control the clasps (retracting the clasp sliders raises
+    the clasps and advancing the clasp sliders lowers the clasps). The paddle knob controls the paddles (rotating the
+    paddle knob clockwise closes the paddles and rotating the paddle knob counterclockwise opens the paddles). The
+    implant release knob controls the release of the implant from the implant catheter. The suture locks control
+    release of the sutures from the clasps. The implant catheter is provided assembled within the steerable catheter.
+   Steerable Catheter (Figure 4)
+    The steerable catheter has a rotational control knob (flex knob) that actuates the flexion mechanism to navigate
+    and position the implant to the target location. A radiopaque marker band located on the distal portion of the
+    catheter indicates the end of the flex section.
+   Guide Sheath (Figure 5)
+    The guide sheath set includes a steerable guide sheath and introducer. The guide sheath provides atrial access. It
+    has a hydrophilic coating and a rotational control knob (flex knob) which actuates the flexion mechanism to
+    position the guide sheath at the target location.
+    The introducer is compatible with a 0.035 in (0.89 mm) guidewire.
+   Stabilizer Rail System (Figure 6)
+    The stabilizer rail system is indicated to aid with positioning and stabilization of the PASCAL Precision system
+    during implantation procedures. The stabilizer rail system can be attached to the guide sheath and implant system
+    as needed any time during the procedure. The use of the stabilizer rail system is recommended.
+   Table (Figure 7)
+    The table is used outside of the sterile field to provide a stable platform for the implant system, guide sheath, and
+    stabilizer rail system. The table is height-adjustable. The use of the table is recommended.
+   Reusable Accessories
+    For reusable accessories, refer to the Edwards Reusable Accessories: Reusable Platform (Model 10000UP),
+    Reusable Plate (Model 10000PT), and Reusable Cradle (Model 10000CR) Instructions for Use (herein referred to as
+    the Edwards Reusable Accessories IFU).
+   Loader (Figure 8)
+    The loader is used to introduce the implant system through the guide sheath seals. The loader is included in the
+    implant system and guide sheath packaging for user convenience.
+   Edwards Reusable Rail System (Figure 9)
+    The reusable rail system (reusable rail and reusable rail extension) is intended to aid with positioning and
+    stabilization of the PASCAL Precision system during implantation procedures. The use of the reusable rail system
+    is optional. If using the reusable rail system, it cannot be used with the Table or the Reusable Cradle (Model
+    10000CR). The reusable rail system must be sterilized prior to each user per Edwards Reusable Rail Set
+    Reprocessing IFU.
+   Edwards Stabilizer Set (Figure 10)
+
+
+
+
+                                                            2
+    The stabilizer set is used with the Edwards Reusable Rail System and is intended to aid with positioning and
+    stabilization of the PASCAL Precision system during implantation procedures.
+
+1.0 Indications
+The PASCAL Precision transcatheter valve repair system (the PASCAL Precision system) is indicated for the
+percutaneous reduction of significant, symptomatic mitral regurgitation (MR ≥ 3+) due to primary abnormality of the
+mitral apparatus (degenerative MR) in patients who have been determined to be at prohibitive risk for mitral valve
+surgery by a heart team, which includes a cardiac surgeon experienced in mitral valve surgery and a cardiologist
+experienced in mitral valve disease, and in whom existing comorbidities would not preclude the expected benefit from
+reduction of the MR.
+The PASCAL Precision System is indicated for improving quality of life and functional status in patients with
+symptomatic severe tricuspid regurgitation despite optimal medical therapy who are deemed at intermediate or
+greater risk for surgery and deemed appropriate for transcatheter edge-to-edge tricuspid valve repair by a
+multidisciplinary heart team.
+
+2.0 Contraindications
+The PASCAL Precision system is contraindicated in patients with the following conditions:
+Applicable to mitral patients:
+ Patients who cannot tolerate procedural anticoagulation or post procedural antiplatelet regimen
+ Untreatable hypersensitivity or contraindication to nitinol alloys (nickel and titanium) or contrast media
+ Evidence of intracardiac, inferior vena cava (IVC) or femoral venous thrombus
+ Active endocarditis of the mitral valve
+ Rheumatic etiology for mitral regurgitation
+Applicable to tricuspid patients:
+ Patients who cannot tolerate procedural anticoagulation or post procedural antiplatelet regimen
+ Untreatable hypersensitivity or contraindication to nitinol alloys (nickel and titanium) or contrast media
+ Active endocarditis or other active infections of the tricuspid valve
+
+3.0 Warnings
+
+3.1 Device Handling
+3.1.1 PASCAL Precision System, Table, Stabilizer Rail System, and Stabilizer Set
+ The devices are designed, intended, and distributed for single use only. There are no data to support the sterility,
+     non-pyrogenicity, and functionality of the devices after reprocessing.
+ Devices should be handled using standard sterile technique to prevent infection.
+ Do not expose any of the devices to any solutions, chemicals, etc., except for the sterile physiological and/or
+     heparinized saline solution. Irreparable damage to the device, which may not be apparent under visual inspection,
+     may result.
+ Do not use any of the devices in the presence of combustible or flammable gases, anesthetics, or
+     cleaners/disinfectants.
+ Do not use the devices if the expiration date has elapsed.
+ Do not use if the packaging seal is broken or if the packaging is damaged for sterile devices.
+ Do not use if any of the devices were dropped, damaged, or mishandled in any way.
+ Standard flushing and de-airing technique should be used during preparation and throughout procedure to
+     prevent air embolism.
+3.1.2 Edwards Reusable Platform, Reusable Plate, Reusable Cradle, and Reusable Rail System
+ The devices are designed, intended, and distributed for multiple uses. For reusable platform, reusable plate, and
+     reusable cradle, refer to the Edwards Reusable Accessories IFU.
+ Edwards Reusable Rail and Stabilizer System should be handled using standard sterile technique to prevent
+     infection.
+
+
+
+
+                                                           3
+   Do not expose any of the devices to any solutions, chemicals, etc., except for the sterile physiological and/or
+    heparinized saline solution. Irreparable damage to the device, which may not be apparent under visual inspection,
+    may result.
+   Do not use any of the devices in the presence of combustible or flammable gases, anesthetics, or
+    cleaners/disinfectants.
+   Do not use if any of the devices were dropped, damaged, or mishandled in any way.
+   The reusable rail system must be sterilized prior to each user per Edwards Reusable Rail Set Reprocessing IFU.
+
+3.2 Clinical Warnings
+ As with any implanted medical device, there is a potential for an adverse immunological response.
+ Serious adverse events, sometimes leading to surgical intervention and/or death, may be associated with the use
+    of this system ("Potential Adverse Events"). A full explanation of the benefits and risks should be given to each
+    prospective patient before use.
+ Careful and continuous medical follow-up is advised so that implant-related complications can be diagnosed and
+    properly managed.
+ Anticoagulation therapy must be determined by the physician per institutional guidelines.
+
+4.0 Precautions
+
+4.1 Precautions Prior to Use
+ Patient selection should be performed by a heart team to assess patient risk and anatomical suitability.
+
+4.2 Precautions After Use
+ Short-term anticoagulation therapy may be necessary after valve repair with the PASCAL Precision system.
+    Prescribe anticoagulation and other medical therapy per institutional guidelines.
+
+5.0 Special Patient Populations
+
+5.1 Pregnancy
+ The PASCAL Precision system has not been tested in pregnant women. Effects on the developing fetus have not
+    been studied. The risks and reproductive effects are unknown at this time.
+
+5.2 Gender
+ No safety or effectiveness related gender differences were observed in clinical studies.
+
+5.3 Ethnicity
+ Insufficient subject numbers prevent ethnicity-related analyses on the clinical safety and effectiveness.
+
+5.4 Pediatrics
+ Safety and effectiveness of the PASCAL Precision system has not been established in pediatric patients.
+
+6.0 Potential Adverse Events
+Below is a list of the potential adverse effects (e.g., complications) associated with the use of the PASCAL Precision
+system:
+ Death
+ Abnormal laboratory values
+ Allergic reaction to anesthetic, contrast, heparin, Nitinol
+ Anemia or decreased hemoglobin (may require transfusion)
+ Aneurysm or pseudoaneurysm
+ Angina or chest pain
+ Anaphylactic shock
+ Arrhythmias – atrial (i.e. atrial fibrillation, Supraventricular tachycardia)
+
+
+
+                                                            4
+   Arrhythmias – ventricular (i.e. ventricular tachycardia, ventricular fibrillation)
+   Arterio-venous fistula
+   Atrial septal injury requiring intervention
+   Bleeding
+   Cardiac arrest
+   Cardiac failure
+   Cardiac injury, including perforation
+   Cardiac tamponade/pericardial effusion
+   Cardiogenic shock
+   Chordal entanglement or rupture that may require intervention
+   Coagulopathy, coagulation disorder, bleeding diathesis
+   Conduction system injury which may require permanent pacemaker
+   Deep vein thrombosis (DVT)
+   Deterioration of native valve (e.g. leaflet tearing, retraction, thickening)
+   Dislodgement of previously deployed implant
+   Dyspnea
+   Edema
+   Electrolyte imbalance
+   Emboli/embolization including air, particulate, calcific material, or thrombus
+   Endocarditis
+   Esophageal irritation
+   Esophageal perforation or stricture
+   Exercise intolerance or weakness
+   Failure to retrieve any PASCAL Precision system components
+   Fever
+   Gastrointestinal bleeding or infarct
+   Heart failure
+   Hematoma
+   Hemodynamic compromise
+   Hemolysis
+   Hemorrhage requiring transfusion or intervention
+   Hypertension
+   Hypotension
+   Implant deterioration (wear, tear, fracture, or other)
+   Implant embolization
+   Implant malposition or failure to deliver to intended site
+   Implant migration
+   Implant thrombosis
+   Infection
+   Inflammation
+   LVOT obstruction
+   Mesenteric ischemia
+   Multi-system organ failure
+   Myocardial infarction
+   Native valve injury
+   Native valve stenosis
+   Nausea and/or vomiting
+   Need for open surgery (conversion, emergent or nonemergent reoperation, explant)
+   Nerve injury
+   Neurological symptoms, including dyskinesia, without diagnosis of TIA or stroke
+   Non-neurological thromboembolic events
+   Pain
+
+
+
+                                                        5
+   Papillary muscle damage
+   Paralysis
+   PASCAL Precision system component(s) embolization
+   Peripheral ischemia
+   Permanent disability
+   Pleural effusion
+   Pulmonary edema
+   Pulmonary embolism
+   Reaction to anti-platelet or anticoagulation agents
+   Renal failure
+   Renal insufficiency
+   Respiratory compromise, respiratory failure, atelectasis, pneumonia – may require prolonged ventilation
+   Retroperitoneal bleed
+   Septal damage or perforation
+   Septicemia, sepsis
+   Skin burn, injury, or tissue changes due to exposure to ionizing radiation
+   Single leaflet device attachment (SLDA)
+   Stroke
+   Syncope
+   Transient ischemic attack (TIA)
+   Urinary tract infection and/or bleeding
+   Valvular regurgitation
+   Vascular injury or trauma, including dissection or occlusion
+   Vessel spasm
+   Ventricular wall damage or perforation
+   Worsening native valve regurgitation / valvular insufficiency
+   Worsening of heart failure
+   Wound dehiscence, delayed or incomplete healing
+
+7.0 How Supplied
+
+7.1 Packaging
+The implant system, guide sheath, stabilizer rail system, and Edwards stabilizer set are individually packaged and
+ethylene oxide sterilized. The table is packaged and provided non-sterile. The Edwards reusable rail, reusable rail
+extension, reusable platform, reusable plate and reusable cradle are individually packaged and provided non-sterile.
+The Edwards reusable rail and reusable rail extension must be sterilized prior to use in accordance with parameters
+outlined in the Edwards Reusable Rail Set Reprocessing IFU.
+
+7.2 Storage
+The PASCAL Precision system should be stored in a cool, dry place.
+
+8.0 Directions for Use
+
+8.1 Physician Training
+The implanting physician shall be experienced in transcatheter techniques and trained on the PASCAL Precision system
+and implant procedure.
+
+8.2 Equipment and Materials
+ Standard cardiac catheterization lab equipment
+ Fluoroscopy system
+ Transesophageal echocardiography (TEE) capabilities (2D and 3D)
+ Pigtail catheter for contrast injection (with compatible sheath)
+
+
+                                                          6
+   Venous puncture kit
+   Transseptal needle, sheath, and guidewire
+   Exchange length 0.035 inch (0.89 mm) guidewire
+   Basins
+   50-60 cc syringes with Luer fitting
+   Heparinized saline
+   Hemostat
+   Surgical towels (e.g. size 43 x 69 cm)
+   Optional: step-up dilators
+   Optional: continuous physiological saline drip (rolling IV pole, IV tubing with thumbwheel occluders, 1-liter bags
+    of heparinized sterile saline solution)
+   Optional: pressure monitoring device
+
+8.3 Device Preparation
+8.3.1 Table
+1. Remove the table from packaging and inspect for damage.
+   If using the Edwards reusable platform and reusable cradle in lieu of the table, refer to the Edwards Reusable
+   Accessories IFU.
+2. Assemble the table as seen in Figure 7.
+8.3.2 Stabilizer Rail System
+1. Remove stabilizer rail system components from packaging and inspect for damage.
+8.3.3 Edwards Reusable Rail System
+1. Remove Edwards reusable rail and reusable rail extension from rail tray and inspect for damage.
+8.3.4 Edwards Stabilizer Set
+1. Remove Edwards stabilizer set components and inspect for damage.
+8.3.5 Guide Sheath
+1. Remove the guide sheath, loader, and introducer from packaging and inspect for gross damage.
+2. Flush and de-air with heparinized saline.
+3. Wipe guide sheath with heparinized saline prior to use.
+8.3.6 Implant System – System Check, Clasp Check, and Resetting
+1. Remove implant system and loader from packaging and inspect for gross damage.
+     CAUTION: If vented cap is not present on the implant catheter flush port, use of the device may result in
+     infection.
+2. Fully elongate implant. Fully retract and advance clasp sliders to confirm proper clasp motion.
+3. If clasps do not move properly, follow steps below to reset.
+   If clasps do move properly, continue to next section “Implant System – Flushing and Preparation”.
+4. Ensure implant is fully closed. Loosen and remove suture locks from suture lock base.
+   Note: Ensure free end of suture is not pulled into handle while loosening suture locks.
+5. Fully retract clasp sliders and place clasp setting tool flush with suture locks, suture lock bases, and implant
+   release knob.
+6. Pull free end of suture on one suture lock base to remove suture slack. Release tension on free end of suture,
+   replace and tighten the suture lock.
+   Repeat for second suture lock.
+7. Remove clasp setting tool. Fully elongate implant. Fully advance and retract sliders to confirm proper clasp
+   motion.
+8.3.7 Implant System – Flushing and Preparation
+1. Close implant.
+2. Ensure clasp sliders are fully retracted and implant is fully closed.
+
+
+
+
+                                                             7
+3. Remove vented cap from implant catheter flush port. Raise distal end of the implant catheter and flush with
+    heparinized saline.
+4. Attach flush port cap to implant catheter flush port.
+5. Attach implant release cover to implant catheter handle.
+6. Fully retract implant catheter. Advance the clasp sliders and set implant in elongated position.
+7. Remove loader cap and guide the loader cap onto the implant system.
+8. Insert the implant through the proximal end of the loader until it exits the distal end. Connect the loader and
+    loader cap.
+9. Advance implant catheter fully so implant exits loader.
+10. Flush heparinized saline through the steerable catheter.
+11. Advance the loader until the distal end of the implant is fully in the loader.
+
+8.4 Implant Procedure
+All implant procedure steps apply to both PASCAL mitral and PASCAL tricuspid implant procedures unless otherwise
+specified. Delivery of the implant should be performed under general anesthesia with hemodynamic monitoring in an
+operating room, hybrid operating room, or cath lab with fluoroscopic and echocardiographic imaging capabilities.
+CAUTION: During the procedure, heparin should be administered so that the ACT is maintained at ≥ 250 sec.
+CAUTION: Excessive contrast media may lead to renal failure. Measure the patient’s creatinine level prior to the
+procedure. Contrast media usage should be monitored.
+8.4.1 Patient Preparation
+1. Prior to sterile draping the patient, assemble and position the table between the legs of the patient, adjusting
+     height of the table as needed. Use towels as support between table and patient's legs. After sterile draping,
+     assemble and attach stabilizer rail system to the table as needed any time during procedure.
+     CAUTION: The table is provided non-sterile; introduction of the table into the sterile field may result in
+     infection.
+    OR
+    Prior to sterile draping the patient, assemble and position the reusable accessories around the legs of patient,
+    adjusting the height and angle of the platform as needed. If using the cradle, place it on the platform in line with
+    the intended femoral vein access site. Refer to the Edwards Reusable Accessories IFU. After sterile draping,
+    assemble and attach stabilizer rail system to the cradle, or reusable rail and stabilizer system to the platform as
+    needed any time during procedure.
+    CAUTION: The reusable accessories (reusable platform, reusable plate, and reusable cradle) are non-sterile;
+    introduction of the reusable accessories into the sterile field may result in infection.
+8.4.2 Femoral Vein Access and Sheath Introduction
+1. Access the common femoral vein using conventional percutaneous puncture methods.
+2. For PASCAL mitral implant procedures:
+    Access the left atrium via transvenous, transseptal techniques using conventional percutaneous methods and
+    place guidewire in left atrium. Dilate the vessel, as needed.
+    CAUTION: (for mitral procedures only) Inappropriate puncture may result in cardiac structure damage
+    requiring surgical repair or other intervention.
+    For PASCAL tricuspid implant procedures:
+   Access the right atrium using conventional percutaneous methods and place guidewire in right atrium. Dilate the
+   vessel, as needed.
+3. For PASCAL mitral implant procedures:
+    Insert guide sheath with introducer over guidewire until guide sheath tip is securely across the septum, using flex
+    mechanism as needed.
+    For PASCAL tricuspid implant procedures:
+    Insert guide sheath with introducer over guidewire until guide sheath tip is inside the right atrium.
+
+
+
+
+                                                           8
+   CAUTION: Excessive manipulation may result in dislodgement or disturbance of a previously implanted
+   device, cardiac structure damage requiring surgical repair or other intervention.
+4. Remove the introducer and guidewire. Do not aspirate and flush the guide sheath until the implant system is
+   inserted.
+   CAUTION: Aspiration or connection of a continuous physiological saline flush to the guide sheath prior to
+   implant system insertion may result in air embolism.
+8.4.3 Implant Delivery
+1. Insert the implant system with the loader into the guide sheath.
+2. Advance implant system until the implant exits the loader. Retract and peel away the loader.
+3. Aspirate and flush guide sheath with heparinized saline. Utilizing the specified syringe, aspirate a minimum of
+     45 cc.
+     CAUTION: Failure to fully aspirate guide sheath or aspiration without the presence of the flush port cap on
+     the implant catheter flush port may result in air embolism.
+4. If desired, connect the continuous physiological saline drip to the implant catheter.
+     CAUTION: Connection of the continuous physiological saline drip to the implant system prior to aspiration
+     may result in air embolism.
+5. Advance implant system until the implant exits the distal end of the guide sheath.
+6. Set the implant in closed position. Retract the clasp sliders.
+7. Adjust guide sheath as needed.
+8. At the discretion of the treating physician, if pressure monitoring is used to continuously assess atrial pressure
+     during procedure, please follow the pressure monitor manufacturer's instruction of use. Connect a fluid filled
+     pressure monitoring device to the steerable catheter.
+    Aspirate and then calibrate at the patient's heart level before obtaining measurement.
+    Note: Pressure monitoring should be used in conjunction with echo. Pressure should be reconciled against
+    echo and Doppler readings. When assessing atrial pressure, ensure that the distal tip of the implant
+    catheter is fully exposed from the steerable catheter.
+9. Advance implant system as needed. Manipulate steerable catheter and guide sheath (flex-unflex, torque in
+    opposing directions, advance-retract) as needed until implant is centered in the target coaptation zone with the
+    appropriate trajectory.
+    CAUTION: Excessive manipulation may result in dislodgement or disturbance of a previously implanted
+    device, cardiac structure damage requiring surgical repair, or other intervention.
+    Note: The radiopaque marker band on the steerable catheter indicates the end of the flex section and can
+    be visualized on fluoroscopy.
+10. Rotate the paddle knob to get the implant into leaflet-capture-ready position.
+11. Torque the implant catheter, as needed, to orient the paddles.
+12. Move one clasp slider to identify which clasp it controls via imaging. Once identified, ensure clasp sliders are fully
+    retracted.
+13. Advance the implant through the valve until paddles are below the free edge of the leaflets.
+14. Verify location and orientation of the implant and adjust position slightly as needed.
+    CAUTION: Excessive manipulation of the implant below the leaflets may cause the implant to be
+    entangled in the chords; chordal entanglement may result in cardiac injury, worsening regurgitation,
+    difficulty or inability to remove the implant requiring additional intervention.
+15. Under imaging guidance, retract the implant until leaflets are positioned between paddles and clasps.
+16. Advance clasp slider(s) so the leaflet(s) are secured between the clasps and paddles.
+    This can be performed for both leaflets simultaneously (clasp lock engaged to move both clasps) or each leaflet
+    individually (clasp lock disengaged to move individual clasp).
+17. Verify leaflet insertion with imaging.
+    If leaflet(s) are not secured between clasps and paddles, retract the clasp slider(s) to release the leaflet(s) and
+    reattempt.
+18. Once leaflets are secured between the clasps and paddles, close the implant.
+
+
+
+                                                             9
+19. Advance implant catheter slightly to release tension on leaflets.
+20. Assess regurgitation and reposition as needed. Once the implant position is confirmed, ensure implant is closed.
+    If repositioning within the ventricle is needed, retract the clasp sliders and set the implant in leaflet-capture-ready
+    position. Adjust clasps and implant orientation as needed.
+    If repositioning within the atrium is needed, retract the clasp sliders and elongate the implant slowly under
+    fluoroscopic guidance while ensuring that the actuation wire does not bend, and retract the implant back into the
+    atrium.
+    CAUTION: Failure to elongate the implant when retracting into the atrium during repositioning may result
+    in leaflet damage or chordal entanglement.
+    CAUTION: Failure to release leaflets from clasps and paddles prior to repositioning may result in leaflet
+    damage.
+8.4.4   Implant Retrieval (if needed)
+Prior to implant release, if needed, it is possible to retrieve the implant system back into the guide sheath for removal.
+Follow the steps below to retrieve the implant.
+CAUTION: Excessive manipulation may result in dislodgement or disturbance of a previously implanted device,
+cardiac structure damage requiring surgical repair, or other intervention.
+1. Retract the clasp sliders.
+2. Elongate the implant slowly under fluoroscopic guidance while ensuring that the actuation wire does not bend.
+     Then retract implant into the atrium. Set the implant in closed position.
+3. Unflex the steerable catheter and retract the implant system until the implant is adjacent to the tip of the guide
+     sheath.
+4. Advance the clasp sliders.
+5. Set the implant in elongated position.
+6. Retract the clasp sliders to open the clasps to approximately 45° on each side.
+7. Retract entire implant system through the guide sheath.
+8.4.5   Implant Release
+To release the implant follow the steps below:
+CAUTION: Failure to follow prescribed release steps may result in difficulty or inability to release implant,
+requiring additional intervention.
+CAUTION: Releasing the implant prior to confirmation that leaflets are securely captured between paddles and
+clasps may result in implant movement or dislodgement leading to a single leaflet device attachment (SLDA)
+or other potential adverse events requiring additional intervention.
+CAUTION: Re-use of the devices (including implant system and guide sheath) after retrieval may cause
+embolism of foreign material or infection. Device may malfunction if re-use is attempted.
+Note: If an additional implant [PASCAL or PASCAL Ace] is placed at the decision of the treating physician,
+caution should be taken to avoid dislodgement of the previously placed implant. Crossing the valve in a low
+profile implant configuration can minimize interaction with the previously placed implant.
+CAUTION: Excessive manipulation may result in dislodgement or disturbance of a previously implanted device,
+cardiac structure damage requiring surgical repair, or other intervention.
+ 1. Ensure that the distal tip of the implant catheter is fully exposed from the steerable catheter.
+ 2. Unscrew and remove implant release cover from implant catheter handle.
+ 3. Unthread and remove one suture lock from the suture lock base.
+ 4. Pull suture lock away from handle to fully remove suture.
+ 5. Repeat steps for other suture lock.
+ 6. Rotate counterclockwise and retract the implant release knob until the implant is released, as confirmed via
+     imaging.
+ 7. Replace suture locks, as needed.
+8.4.6 Device Removal and Closure
+1. Retract implant catheter completely into steerable catheter. Gradually unflex and remove implant system.
+     Gradually unflex and remove guide sheath.
+
+
+
+                                                            10
+   CAUTION: Failure to unflex devices prior to removal may result in vessel damage.
+2. Perform standard percutaneous closure of access site.
+8.4.7 Reusable Rail and Stabilizer System Removal
+1. Remove stabilizers from the reusable rail system components and dispose.
+2. Remove the reusable rail extension from the reusable rail.
+3. Remove the reusable rail from the reusable platform.
+4. Perform point-of-use cleaning to remove gross soil. Place rail and rail extension into the rail tray and secure the
+     lid for reprocessing.
+     Note: The knob on the reusable rail must be fully unthreaded in order to fit properly in the rail tray.
+
+9.0 Magnetic Resonance (MR) Safety
+Non-clinical testing has demonstrated that the PASCAL and PASCAL Ace implants are MR Conditional. A patient with
+this device can be safely scanned in an MR system meeting the following conditions:
+  Static magnetic fields of 1.5 T and 3.0 T
+  Maximum spatial field gradient of 3,000 gauss/cm (30 T/m)
+  Maximum MR system-reported, whole body averaged specific absorption rate (SAR) of 4 W/kg (First Level
+     Controlled Operating Mode).
+Under the scan conditions defined above, the implant is expected to produce a maximum temperature rise of less than
+4 °C after 15 minutes of continuous scanning.
+In non-clinical testing, the image artifact caused by the device in a worst case multiple implant configuration extends
+up to 15 mm from the implant when imaged in the worst case gradient echo pulse sequence in a 3.0 T MRI system.
+
+10.0    Recovered Implant and Device Disposal
+Edwards Lifesciences is interested in obtaining recovered clinical specimens of the implant for analysis. A written
+report summarizing our findings will be provided upon completion of our evaluation. Please contact Edwards for
+return of the recovered implant.
+If you do decide to return any of the devices, please follow the following instructions:
+  Unopened Package with Sterile Barrier Intact:
+     If the pouches have not been opened, return the device in its original packaging.
+  Package Opened but Not Implanted:
+     If a pouch is opened, the device is no longer sterile. Please return the device in its original packaging.
+  Explanted Implant:
+     The explanted implant should be placed into a suitable histological fixative such as 10% formalin or 2%
+     glutaraldehyde and returned to Edwards.
+
+10.1    Disposal
+Used single use devices may be handled and disposed of in the same manner as hospital waste and bio-hazardous
+materials in accordance with local regulations as there are no special risks related to the disposal of these devices.
+For disposal of the reusable accessories, refer to the Edwards Reusable Accessories IFU.
+
+11.0    Patient Information
+
+11.1    Implant Card Information
+A patient implant card is provided with each implant system. After implantation, please complete all requested
+information and provide the implant card to the patient. This implant card allows patients to inform healthcare
+providers what type of implant they have when they seek care.
+
+
+
+
+                                                            11
+11.2      Tricuspid Patient Selection
+Patient selection should be performed by a multi-disciplinary heart team. It is advised that the heart team assess
+whether the use of the PASCAL system is preferable to surgery or other available treatment options.
+It is advised that the heart team specifically consider the following when assessing patients for the use of the PASCAL
+system:
+  The patient is at intermediate or greater risk for surgical tricuspid valve repair or replacement.
+  The patient has anatomy suitable for use of a PASCAL implant. Tricuspid valve anatomy which may preclude
+      proper device deployment and function, including but not limited to:
+               o   Evidence of moderate to severe calcification in the grasping area
+               o   Excessive chordae structure in the grasping area
+               o   Presence of perforation in the grasping area
+              o Severe leaflet tethering or immobile leaflet
+      The patient’s current quality of life or functional status
+
+11.3      Information to be Supplied to the Tricuspid Patient
+Physicians should consider the following information when counseling patients about the PASCAL implant and
+procedure:
+ The potential benefits and risks of the PASCAL Precision system.
+ Alternative therapies available to the patients and their advantages and disadvantages.
+ Patients who have good baseline quality of life and functional status may not experience further improvement in
+    these attributes following treatment with the PASCAL Precision system. Patients on average are unlikely to
+    experience any survival benefit or a reduced rate of heart failure-related hospitalization.
+The following are measures that the patient may have to take following the PASCAL Procedure:
+ Patients undergoing PASCAL procedures should be prescribed prophylactic antibiotic therapy prior to such
+    procedures.
+ Anticoagulation and other medical therapy should be prescribed per institutional guidelines.
+ Patients should be advised to limit strenuous physical activity for at least the first month post-procedure or longer
+    if warranted.
+Patient brochures are available to each site and should be given to the patient to inform them of the risks and benefits
+of the procedure.
+
+12.0      Clinical Data
+The PASCAL Precision system and the PASCAL system (herein referred to as PASCAL system) were studied in clinical
+trials entitled "CLASP IID trial" and "CLASP II TR trial."
+
+12.1      CLASP IID trial
+A. Study Design
+The main cohort of the CLASP IID trial was a prospective, multicenter, randomized, parallel-group study. Eligible
+patients were randomized (2:1) into two groups: PASCAL system and MitraClip system. The CLASP IID trial also had a
+single-arm side registry that enrolled eligible patients deemed inappropriate for randomization due to complex mitral
+valve anatomy deemed suitable for treatment with the PASCAL system, but not for the MitraClip System.
+The CLASP IID trial employed a Central Screening Committee (CSC) that ensured patient appropriateness for
+enrollment, an independent Data Safety Monitoring Board (DSMB) that was instructed to notify the applicant of any
+safety or compliance issues, a Clinical Events Committee (CEC) that was responsible for adjudicating endpoint related
+events reported during the trial, and an echocardiographic core laboratory for independently analyzing all
+echocardiograms.
+1. Clinical Inclusion and Exclusion Criteria
+Enrollment in the CLASP IID trial was limited to patients who met the following inclusion criteria:
+ Eighteen (18) years of age or older.
+
+
+
+                                                                12
+   Patient is able and willing to give informed consent and follow protocol procedures and comply with follow-up
+    visit requirements.
+   Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team.
+   Patient is determined to be a candidate for transcatheter mitral valve repair by the heart team for both PASCAL
+    system and MitraClip (for randomized cohort only).
+   Patient must be deemed a candidate for transseptal catheterization by the site interventional operator.
+   Mitral regurgitation (3+ to 4+) as measured by the Echocardiographic Core Laboratory via transthoracic
+    echocardiogram (TTE) or transesophageal echocardiogram (TEE).
+   Suitable valve and regurgitant jet morphology.
+   Left ventricular ejection fraction (LVEF) > 20%.
+   LVEDD < 80 mm by TTE.
+Patients were not permitted to be enrolled in the CLASP IID trial if they met any of the following exclusion criteria:
+ Patient in whom a TEE is contraindicated or screening TEE is unsuccessful.
+ Mitral valve anatomy which may preclude proper PASCAL system or MitraClip (for randomized cohort only)
+     access, use and/or deployment or sufficient reduction in MR.
+ Echocardiographic evidence of intracardiac mass, thrombus, or vegetation. Chronic scarred thrombi may be
+     considered for inclusion by the core laboratory.
+ Echocardiographic evidence of severe right ventricular dysfunction per core laboratory assessment.
+ Patient with refractory heart failure requiring advanced intervention (i.e., left ventricular assist device,
+     transplantation; American College of Cardiology/American Heart Association Stage D heart failure).
+ Clinically significant, untreated coronary artery disease.
+ Recent stroke.
+ Other severe valve disorders requiring intervention or left ventricular outflow obstruction.
+ Infiltrative cardiomyopathies (e.g., amyloidosis, hemochromatosis, sarcoidosis), hypertrophic cardiomyopathy,
+     restrictive cardiomyopathy, constrictive pericarditis, or any other structural heart disease causing heart failure
+     other than dilated cardiomyopathy of either ischemic or non-ischemic etiology.
+ Bradycardia with heart rate < 45 bpm (unless treated with a permanent pacemaker) or uncontrolled
+     tachyarrhythmias.
+ Any recent percutaneous coronary, carotid, endovascular intervention, carotid surgery, or cardiac surgery.
+ Recent implant or revision of any rhythm management device (i.e., pacemaker, implantable cardioverter
+     defibrillator [ICD], cardiac resynchronization therapy [CRT] with or without cardioverter-defibrillator).
+ Tricuspid valve disease requiring surgery or severe tricuspid regurgitation.
+ Any planned interventional cardiac procedure.
+ Need for emergent or urgent surgery for any reason or any planned cardiac surgery within the next 12 months.
+ Any prior mitral valve surgery or transcatheter mitral valve procedure (excluding chordal replacement or surgical
+     annuloplasty repair).
+ Active systemic infection, including active endocarditis.
+ Active rheumatic heart disease or rheumatic etiology for MR.
+ Severe aortic stenosis or regurgitation.
+ Absence of CRT with a Class I indication criteria for biventricular pacing.
+ Resting systolic blood pressure < 90 or > 160 mmHg after repeated measurements.
+ Estimated pulmonary artery systolic pressure (PASP) > 70 mmHg assessed by site based on echocardiography or
+     right heart catheterization, unless active vasodilator therapy in the catheterization laboratory is able to reduce the
+     pulmonary vascular resistance (PVR) to < 3 Wood units or between 3 and 4.5 Wood units with V wave less than
+     twice the mean of the pulmonary capillary wedge pressure.
+ Known history of untreated, severe carotid stenosis.
+ History of deep vein thrombosis (DVT) or pulmonary embolism (PE).
+ Presence of an occluded or thrombosed inferior vena cava (IVC) filter that would interfere with the delivery
+     catheter, or presence of an ipsilateral deep vein thrombosis.
+ Severe chronic obstructive pulmonary disease (COPD).
+ Severe renal insufficiency with eGFR ≤ 25 ml/min or requiring chronic renal replacement therapy.
+
+
+
+
+                                                            13
+   Untreatable hypersensitivity or contraindication to any of the following: aspirin or clopidogrel or ticlopidine;
+    heparin or bivalirudin, or warfarin; nitinol alloys (nickel and titanium); or contrast media.
+   Pregnant or planning pregnancy within next 12 months.
+    Note: Female patients of childbearing potential need to have a negative pregnancy test performed within
+    14 days prior to intervention and be adherent to an accepted method of contraception.
+   Concurrent medical condition with a life expectancy of less than 12 months in the judgment of the Investigator.
+   Patient is currently participating in another investigational biologic, drug or device clinical study where the
+    primary study endpoint was not reached at time of enrollment.
+   Other medical, social, or psychological conditions that preclude appropriate consent and follow-up, including
+    patients under guardianship.
+2. Follow-up Schedule
+The follow-up time points included day of implantation, discharge, 30 days, 6 months, 1 year, and annually thereafter
+to 5 years post procedure. Preoperative and post-operative assessments included physical assessments and medical
+history, laboratory measurements, imaging tests, and health surveys. Adverse events and complications were recorded
+at all visits.
+3. Clinical Endpoints
+The primary safety endpoint was a composite of Major Adverse Events (MAEs) at 30 days, which included:
+cardiovascular mortality, stroke, myocardial infarction, new need for renal replacement therapy, severe bleeding
+(defined as major bleeding or above), and non-elective mitral valve re-intervention (either percutaneous or surgical).
+The hypothesis for the primary safety endpoint of the randomized cohort was as follows:
+
+
+                                            H0: PPASCAL(T) - PMitraClip(T) ≥ 15%
+                                            HA: PPASCAL(T) - PMitraClip(T) < 15%
+
+
+where PPASCAL and PMitraClip represent the proportions of patients with MAEs at 30 days in the PASCAL system and
+MitraClip arms, respectively, and 15% is the non-inferiority margin.
+The primary effectiveness endpoint was the proportion of patients with MR ≤ 2+ at 6 months as assessed by TTE by
+the Echocardiographic Core Laboratory. The hypothesis for the primary effectiveness endpoint of the randomized
+cohort was as follows:
+
+
+                                           H0: PPASCAL(T) - PMitraClip(T) ≤ -18%
+                                           HA: PPASCAL(T) - PMitraClip(T) > -18%
+
+
+where PPASCAL and PMitraClip represent the proportions of patients with MR ≤ 2+ at 6 months in the PASCAL system and
+MitraClip arms, respectively, and -18% is the non-inferiority margin.
+Both the primary safety and the primary effectiveness hypotheses of the randomized cohort were to be tested at a
+one-sided significance level of 0.05. The registry cohort was to be analyzed descriptively.
+Among the secondary endpoints, those to be evaluated at the 6-month or earlier follow-up time points included the
+following:
+  Major adverse event rate at 6 months
+  All-cause mortality at 30 days and 6 months
+  Heart failure hospitalization at 30 days and 6 months
+  New onset of permanent atrial fibrillation at 30 days
+  Non-elective mitral valve re-intervention (either percutaneous or surgical) at 6 months
+  Residual atrial septal defect (ASD) by Doppler at 30 days and 6 months
+  Transfusion ≥ 2 units of whole blood or packed red blood cells through discharge
+  GI complication requiring surgery at 30 days
+  6 Minute Walk Test (6MWT) at 30 days and 6 months
+
+
+
+                                                            14
+   Quality of life (QoL): Kansas City Cardiomyopathy Questionnaire (KCCQ), SF-36, and EQ-5D-5L at 30 days and 6
+    months
+   Total procedure time (pre-procedure prep time, procedure time, post-procedure time) through discharge
+   Total length of stay at discharge
+The planned sample size was 300 patients for the randomized cohort and 150 patients for the registry cohort. The
+randomized cohort employed a Bayesian adaptive design that would allow for three interim analyses by an unblinded
+independent statistician when 180, 210, and 240 patients, respectively, would have reached the 6-month follow-up. If
+the predictive probability of success for both the primary safety and effectiveness endpoints was to be greater than
+96.5% in the first interim analysis, or greater than 95.0% in other interim analyses, an early win would be declared.
+However, even if an early win was to be declared in a planned interim analysis, the trial would continue the enrollment
+of 300 patients in the randomized cohort.
+B. Accountability of PMA Cohort
+The enrollment into the CLASP IID trial took place between November 2018 and December 2021. A total of 300
+patients were enrolled in the randomized cohort and 98 patients in the registry cohort at 54 investigational sites in the
+U.S., Canada, and Germany.
+The first planned interim analysis of the randomized cohort included 180 patients (117 in the PASCAL system arm and
+63 in the MitraClip arm) and reflected data collected through June 20, 2022. The results of this interim analysis are
+summarized herein and used to support the PMA approval decision.
+The dispositions of the randomized patients at the time of the first planned interim analysis are detailed in Figure 11.
+
+
+                          Figure 11: Patient Enrollment/Disposition (Randomized Cohort)
+
+
+
+
+The analysis populations for the randomized cohort included: modified Intent-to-Treat (mITT) (safety) Population, mITT
+(effectiveness) Population, and As-Treated (AT) Population, as defined in Table 1. The primary safety and effectiveness
+analyses were performed on the mITT (safety) and mITT (effectiveness) populations, respectively.
+
+
+                                Table 1: Analysis Populations (Randomized Cohort)
+ Analysis Population        Definition                                                             Number of
+                                                                                                   Patients
+                                                                                                   PASCAL     MitraClip
+ modified Intent-to-        All patients randomized to each treatment arm (i.e., ITT) who had      117        63
+ Treat (mITT) (safety)      the study procedure attempted (initiation of skin incision).
+
+
+
+
+                                                           15
+ Analysis Population           Definition                                                           Number of
+                                                                                                    Patients
+                                                                                                    PASCAL    MitraClip
+ mITT (effectiveness)          All patients in the mITT (safety) population who had a study         117       63
+                               device attempted (insertion of the guide sheath or steerable guide
+                               into the femoral vein).
+ As-Treated (AT)               All patients in the mITT (effectiveness) population who had a        116*      63
+                               study device attempted and implanted at the exit from procedure
+                               room.
+ *One (1) patient had an aborted procedure due to inability to grasp leaflets.
+
+
+At the time of database lock, of the randomized patients eligible for the 6-month visit, 94.5% in the PASCAL system
+arm and 94.9% in the MitraClip arm completed the visit, as summarized in Table 2.
+
+
+                        Table 2: Visit Compliance (Randomized Cohort) – mITT (Safety) Population
+ Visit Status                      Randomized Cohort (N=180)
+                                   30 Days                                    6 months
+                                   PASCAL (N=117)       MitraClip (N=63)      PASCAL (N=117)        MitraClip (N=63)
+ Ineligible for visit              1                    1                     7                     4
+ Eligible for visit*               116                  62                    110                   59
+ Follow-up visit completed     †
+                                   98.3% (114/116)      100.0% (62/62)        94.5% (104/110)       94.9% (56/59)
+ *Patients were considered eligible if they completed the visit, or their visit windows were open and they were alive
+ and had not exited the study prior to the window opening.
+ †
+   Categorical variables: % (n/Total N)
+
+
+In the registry cohort, a total of 98 patients underwent an index procedure with the PASCAL system, 92 of whom had
+the study device implanted and constituted the Implanted Population. Six (6) patients did not receive a study device
+due to inability to grasp leaflets (n=3), increased transmitral valve gradient (n=2) or insufficient MR reduction (n=1).
+The visit compliance of the registry patients implanted with a study device is shown in Table 3.
+
+
+                           Table 3: Visit Compliance (Registry Cohort) – Implanted Population
+ Visit Status                                                Registry Cohort (N=92)
+                                                             30 Days                      6 Months
+ Ineligible for visit                                        1                            6
+ Eligible for visit*                                         91                           86
+ Follow-up visit completed     †
+                                                             96.7% (88/91)                90.7% (78/86)
+ *Patients were considered eligible if they completed the visit, or their visit windows were open and they were alive
+ and had not exited the study prior to the window opening.
+ †
+   Categorical variables: % (n/Total N)
+
+
+C. Study Population Demographics and Baseline Characteristics
+The demographics and baseline characteristics of the study population in the randomized cohort are typical for a DMR
+study performed in the US, as shown in Table 4. The two treatment arms were well balanced, with no significant
+differences in patient demographics and baseline characteristics.
+
+
+
+                                                                 16
+Table 4: Patient Demographics and Baseline Characteristics (Randomized Cohort) – mITT (Safety) Population
+Demographics and Baseline Characteristics                          Randomized Cohort Summary              p-
+                                                                   Statistics* (N=180)                    value†
+                                                                   PASCAL              MitraClip
+                                                                   (N=117)             (N=63)
+Age (years)                                                        81.1 ± 6.87 (117)   81.2 ± 6.24 (63)   0.926
+Sex at birth
+  Male                                                             66.7% (78/117)      68.3% (43/63)      0.869
+Race
+  Asian                                                            4.3% (5/117)        1.6% (1/63)        0.598
+  Black or African American                                        2.6% (3/117)        3.2% (2/63)
+  White                                                            71.8% (84/117)      76.2% (48/63)
+  Other                                                            2.6% (3/117)        0.0% (0/63)
+  Not available       ‡
+                                                                   18.8% (22/117)      19.0% (12/63)
+Body mass index (kg/m )   2
+                                                                   25.9 ± 5.40 (117)   26.2 ± 4.82 (63)   0.499
+New York Heart Association (NYHA) functional class
+  Class I                                                          0.9% (1/117)        0.0% (0/63)        0.573
+  Class II                                                         38.5% (45/117)      38.1% (24/63)
+  Class III                                                        57.3% (67/117)      54.0% (34/63)
+  Class IV                                                         3.4% (4/117)        7.9% (5/63)
+Left ventricular ejection fraction (LVEF; %)                       59.6 ± 8.68 (117)   58.3 ± 9.04 (63)   0.346
+Society of Thoracic Surgeons (STS) score for mitral valve          5.7 ± 3.27 (117)    5.1 ± 2.58 (63)    0.437
+replacement (%)
+STS score for mitral valve repair (%)                              4.1 ± 2.82 (117)    3.6 ± 2.16 (63)    0.476
+European System for Cardiac Operative Risk Evaluation              3.9 ± 2.93 (117)    4.1 ± 3.09 (63)    0.736
+(EuroSCORE) II (%)
+Clinical frailty total score§
+  ≤3                                                               17.9% (21/117)      15.9% (10/63)      0.837
+  >3                                                               82.1% (96/117)      84.1% (53/63)
+Cardiomyopathy                                                     13.7% (16/117)      17.5% (11/63)      0.517
+Coronary artery disease                                            39.3% (46/117)      39.7% (25/63)      1.000
+(≥ 50% stenosis)
+Hypertension                                                       83.8% (98/117)      90.5% (57/63)      0.263
+Myocardial infarction                                              16.2% (19/117)      11.1% (7/63)       0.385
+Stroke                                                             7.7% (9/117)        1.6% (1/63)        0.169
+Atrial fibrillation                                                57.3% (67/117)      60.3% (38/63)      0.752
+Pacemaker/implantable cardioverter defibrillator                   6.0% (7/117)        14.3% (9/63)       0.096
+Percutaneous coronary intervention (PCI)/stent                     23.1% (27/117)      22.2% (14/63)      1.000
+Total number of open-heart surgeries (valve and coronary artery bypass graft)
+  0                                                                87.2% (102/117)     90.5% (57/63)      0.873
+
+
+
+
+                                                            17
+ Demographics and Baseline Characteristics                                 Randomized Cohort Summary                 p-
+                                                                           Statistics* (N=180)                       value†
+                                                                           PASCAL               MitraClip
+                                                                           (N=117)              (N=63)
+   1                                                                       12.0% (14/117)       9.5% (6/63)
+   2                                                                       0.9% (1/117)         0.0% (0/63)
+ Chronic obstructive pulmonary disease (COPD)                              17.1% (20/117)       19.0% (12/63)        0.838
+ Home oxygen use                                                           5.1% (6/117)         4.8% (3/63)          1.000
+ Diabetes                                                                  16.2% (19/117)       23.8% (15/63)        0.235
+ Renal insufficiency or failure                                            35.0% (41/117)       42.9% (27/63)        0.335
+   Stage 1 (eGFR >= 90)                                                    0.0% (0/117)         0.0% (0/63)          -
+   Stage II (eGFR 60-89)                                                   5.1% (6/117)         4.8% (3/63)          1.000
+   Stage III (eGFR 30-59)                                                  28.2% (33/117)       36.5% (23/63)        0.311
+   Stage IV (eGFR 15-29)                                                   1.7% (2/117)         1.6% (1/63)          1.000
+   Stage V (eGFR < 15)                                                     0.0% (0/117)         0.0% (0/63)          -
+ History of renal replacement therapy (e.g., dialysis)                     0.9% (1/117)         0.0% (0/63)          1.000
+ COVID-19                                                                  0.9% (1/111)         1.7% (1/59)          1.000
+ Mitral regurgitation (MR) severity ≥ 3+ at baseline   ‖
+                                                                           100.0%               100.0% (63/63)       -
+                                                                           (117/117)
+ Number of hospitalizations for heart failure in the last 12 months
+   0                                                                       65.8% (77/117)       60.3% (38/63)        0.736
+   1                                                                       23.1% (27/117)       30.2% (19/63)
+   2                                                                       7.7% (9/117)         7.9% (5/63)
+   3                                                                       3.4% (4/117)         1.6% (1/63)
+ Total number of days hospitalized for heart failure in the last 12        8.6 ± 6.87 (38)      8.0 ± 6.73 (25)      0.687
+ months (for those who had heart failure hospitalization)
+ *Categorical variables: % (n/Total N); continuous variables: Mean ± SD (n)
+ †
+   p-value was based on Kruskal-Wallis test for continuous variables and Fisher's Exact test for categorical variables.
+   ‡
+     Race not collected for patients in Germany due to privacy regulations.
+   §
+     A clinical frailty score of ≤ 3 was inclusive of "very fit," "well," and "managing well." A clinical frailty score of > 3
+ was inclusive of "vulnerable," "mildly frail," "moderately frail," "severely frail," "very severely frail," and
+ "terminally ill."
+   ‖
+     Baseline MR severity was determined by transthoracic echocardiogram (TTE) for all patients except for 2 patients
+ determined by transesophageal echocardiogram (TEE).
+
+
+All patients in the CLASP IID trial were required to be at prohibitive risk for surgical mitral valve repair or replacement
+per the local heart team. Reasons for prohibitive risk are summarized in Table 5 for the randomized cohort. The most
+common reason for prohibitive risk for both treatment arms was frailty as assessed by a cardiac surgeon using the
+Canadian Study of Health and Aging (CSHA) Frailty Scale (84.6% in the PASCAL system arm and 90.5% in the MitraClip
+arm).
+
+
+
+
+                                                              18
+                Table 5: Reasons for Prohibitive Risk (Randomized Cohort) – mITT (Safety) Population
+ Prohibitive Risk Factors*                                                        Summary Statistics†
+                                                                                  PASCAL             MitraClip
+                                                                                  (N=117)            (N=63)
+ Society of Thoracic Surgeons (STS) predicted mortality risk score for mitral     21.4% (25/117)     14.3% (9/63)
+ valve replacement: ≥ 8%
+ STS predicted mortality risk score for mitral valve repair: ≥ 6%                 17.9% (21/117)     9.5% (6/63)
+ Porcelain aorta or extensively calcified ascending aorta                         1.7% (2/117)       0.0% (0/63)
+ Frailty (assessed by in-person cardiac surgeon consultation)                     84.6% (99/117)     90.5% (57/63)
+ Hostile chest                                                                    6.0% (7/117)       6.3% (4/63)
+ Severe liver disease/cirrhosis (Model for End-Stage Liver Disease score > 12)    0.0% (0/117)       1.6% (1/63)
+ Severe pulmonary hypertension (systolic pulmonary artery pressure > 2/3          2.6% (3/117)       4.8% (3/63)
+ systemic pressure)
+ Right ventricular dysfunction                                                    0.9% (1/117)       1.6% (1/63)
+ Chemotherapy for malignancy                                                      1.7% (2/117)       1.6% (1/63)
+ Immobility                                                                       11.1% (13/117)     12.7% (8/63)
+ Acquired immunodeficiency syndrome (AIDS)                                        0.0% (0/117)       0.0% (0/63)
+ High risk of aspiration                                                          3.4% (4/117)       7.9% (5/63)
+ Internal mammary artery (IMA) at high risk of injury                             1.7% (2/117)       0.0% (0/63)
+ Other                                                                            28.2% (33/117)     22.2% (14/63)
+ *At baseline, patients may present with more than one prohibitive risk factor.
+  †
+    Categorical variables: % (n/Total N)
+
+
+The demographics and baseline characteristics of the study population in the registry cohort are summarized in Table
+6.
+
+
+     Table 6: Patient Demographics and Baseline Characteristics (Registry Cohort) – Implanted Population
+ Demographics and Baseline Characteristics                                                       Registry Cohort
+                                                                                                 Summary
+                                                                                                 Statistics*
+                                                                                                 (N=92)
+ Age (years)                                                                                     81.4 ± 6.41 (92)
+ Sex at birth
+   Male                                                                                          62.0% (57/92)
+ Race
+   Asian                                                                                         3.3% (3/92)
+   Black or African American                                                                     4.3% (4/92)
+   White                                                                                         72.8% (67/92)
+   Other                                                                                         4.3% (4/92)
+   Not available   †
+                                                                                                 15.2% (14/92)
+ Body mass index (kg/m )   2
+                                                                                                 25.5 ± 4.43 (92)
+ New York Heart Association (NYHA) functional class
+
+
+
+                                                            19
+Demographics and Baseline Characteristics                                       Registry Cohort
+                                                                                Summary
+                                                                                Statistics*
+                                                                                (N=92)
+  Class I                                                                       3.3% (3/92)
+  Class II                                                                      28.3% (26/92)
+  Class III                                                                     64.1% (59/92)
+  Class IV                                                                      4.3% (4/92)
+Left ventricular ejection fraction (LVEF; %)                                    58.7 ± 10.58 (92)
+Society of Thoracic Surgeons (STS) score for mitral valve replacement (%)       6.6 ± 4.90 (92)
+STS score for mitral valve repair (%)                                           4.6 ± 4.07 (92)
+European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (%)        5.0 ± 4.34 (92)
+Clinical frailty total score   ‡
+
+
+  ≤3                                                                            17.4% (16/92)
+  >3                                                                            82.6% (76/92)
+Cardiomyopathy                                                                  19.6% (18/92)
+Coronary artery disease                                                         43.5% (40/92)
+(≥ 50% stenosis)
+Hypertension                                                                    83.7% (77/92)
+Myocardial infarction                                                           16.3% (15/92)
+Stroke                                                                          5.4% (5/92)
+Atrial fibrillation                                                             68.5% (63/92)
+Pacemaker/implantable cardioverter defibrillator                                16.3% (15/92)
+Percutaneous coronary intervention (PCI)/stent                                  21.7% (20/92)
+Total number of open-heart surgeries (valve and coronary artery bypass graft)
+  0                                                                             81.5% (75/92)
+  1                                                                             17.4% (16/92)
+  2                                                                             1.1% (1/92)
+Chronic obstructive pulmonary disease (COPD)                                    14.1% (13/92)
+Home oxygen use                                                                 7.6% (7/92)
+Diabetes                                                                        19.6% (18/92)
+Renal insufficiency or failure                                                  51.1% (47/92)
+  Stage I (eGFR >= 90)                                                          0.0% (0/92)
+  Stage II (eGFR 60-89)                                                         5.4% (5/92)
+  Stage III (eGFR 30-59)                                                        39.1% (36/92)
+  Stage IV (eGFR 15-29)                                                         6.5% (6/92)
+  Stage V (eGFR < 15)                                                           0.0% (0/92)
+History of renal replacement therapy (e.g., dialysis)                           0.0% (0/92)
+COVID-19                                                                        3.4% (3/89)
+Mitral regurgitation (MR) severity ≥ 3+ at baseline§                            100.0% (92/92)
+Number of hospitalizations for heart failure in the last 12 months
+
+
+
+                                                         20
+ Demographics and Baseline Characteristics                                                             Registry Cohort
+                                                                                                       Summary
+                                                                                                       Statistics*
+                                                                                                       (N=92)
+   0                                                                                                   62.6% (57/91)
+   1                                                                                                   23.1% (21/91)
+   2                                                                                                   8.8% (8/91)
+   3                                                                                                   4.4% (4/91)
+   4                                                                                                   1.1% (1/91)
+ Total number of days hospitalized for heart failure in the last 12 months (for those who had          7.9 ± 8.49 (33)
+ heart failure hospitalization)
+ *Categorical variables: % (n/Total N); continuous variables: Mean ± SD (n)
+  †
+    Race not collected for patients in Germany due to privacy regulations.
+  ‡
+    A clinical frailty score of ≤ 3 was inclusive of "very fit," "well," and "managing well." A clinical frailty score of > 3
+ was inclusive of "vulnerable," "mildly frail," "moderately frail," "severely frail," "very severely frail," and
+ "terminally ill."
+  §
+    Baseline MR severity was determined by transthoracic echocardiogram (TTE) for all patients except for 2 patients
+ determined by transesophageal echocardiogram (TEE).
+
+
+The anatomical criteria of patients in the registry cohort that rendered the patients ineligible for randomization are
+summarized in Table 7. The most common anatomical complexity was the presence of two or more independent
+significant jets (42.4%), followed by evidence of severe bileaflet/multi-scallop prolapse involvement (17.4%), mitral
+valve orifice area < 4.0 cm2 (15.2%), and large flail gap (> 10 mm) and/or flail width (> 15 mm) (13.0%). A total of
+83.7% of patients met 1 anatomical complexity criterion and 16.3% met 2 criteria.
+
+
+                       Table 7: Anatomical Criteria (Registry Cohort) – Implanted Population
+ Anatomical Criteria                                                                   Summary Statistics* (N=92)
+ Presence of two or more independent significant jets                                  42.4% (39/92)
+ Evidence of severe bileaflet/multi-scallop prolapse involvement                       17.4% (16/92)
+ Mitral valve orifice area < 4.0 cm   2
+                                                                                       15.2% (14/92)
+ Large flail gap (> 10 mm) and/or large flail width (> 15 mm)     †
+                                                                                       13.0% (12/92)
+ Presence of one significant jet in the commissural area                               12.0% (11/92)
+ Presence of significant cleft or perforation in the grasping area                     6.5% (6/92)
+ Leaflet mobility length < 8 mm                                                        4.3% (4/92)
+ Evidence of moderate to severe calcification in the grasping area                     4.3% (4/92)
+ History of endocarditis and significant tissue defects in the leaflet   †
+                                                                                       1.1% (1/92)
+ Total number of anatomical criteria met
+   1                                                                                   87.3% (77/92)
+   2                                                                                   16.3% (15/92)
+ *Categorical variables: % (n/Total N); patients can be counted in more than one anatomical criterion category.
+ †
+   Anatomical criterion not pre-specified in the study protocol but identified by the Central Screening Committee as
+ an anatomical criterion that made valve anatomy suitable for a PASCAL implant, but not for a MitraClip implant.
+
+
+D. Safety and Effectiveness Results
+
+
+
+                                                             21
+This section summarizes the results of the first planned interim analysis of the randomized cohort, along with the
+results of the registry cohort. For brevity, only select results of the registry cohort are presented.
+1. Primary Safety Endpoint
+The primary safety endpoint results for the randomized cohort are presented in Table 8. The proportion of patients
+with MAEs at 30 days was 3.4% in the PASCAL system arm and 4.8% in the MitraClip arm, with a rate difference
+(PASCAL system - MitraClip) of -1.3%. Since the one-sided 95% upper confidence bound of the rate difference was
+5.1%, which was lower than the pre-specified non-inferiority margin of 15%, the primary safety endpoint was met.
+
+
+                    Table 8: MAEs at 30 Days (Randomized Cohort) – mITT (Safety) Population
+                   Variable                               PASCAL (N=117)                         MitraClip (N=63)
+                                                 No. Events     Patients* % (n/N)       No. Events     Patients % (n/N)
+ Composite major adverse events (MAEs)                5         3.4% (4/116)                 3         4.8% (3/63)
+   Cardiovascular death                               1         0.9% (1/116)                 1         1.6% (1/63)
+   Stroke                                             0         0.0% (0/116)                 0         0.0% (0/63)
+   Myocardial infarction                              0         0.0% (0/116)                 0         0.0% (0/63)
+   New need for renal replacement therapy             0         0.0% (0/116)                 0         0.0% (0/63)
+   Severe bleeding                                    3         2.6% (3/116)                 2         3.2% (2/63)
+   Non-elective mitral valve re-intervention          1         0.9% (1/116)                 0         0.0% (0/63)
+ Composite rate difference (PASCAL -                                               -1.3%
+ MitraClip)
+ One-sided 95% upper confidence bound †                                             5.1%
+ Non-inferiority margin                                                            15.0%
+ Non-inferiority test                                                              Success
+ *One (1) patient who was excluded from the denominator was not followed for at least 30 days and did not have an
+ MAE at the time of the last follow-up.
+ †
+   One-sided 95% upper confidence bound was based on unpooled Z test with continuity correction.
+
+
+The primary safety endpoint results for the registry cohort are summarized in Table 9. The proportion of patients with
+MAEs at 30 days was 8.7%.
+
+
+                        Table 9: MAEs at 30 Days (Registry Cohort) – Implanted Population
+ Variable                                                                No. Events                Patients % (n/N)
+ Composite MAE                                                                 9                      8.7% (8/92)
+   Cardiovascular death                                                        1                      1.1% (1/92)
+   Stroke                                                                      1                      1.1% (1/92)
+   Myocardial infarction                                                       1                      1.1% (1/92)
+   New need for renal replacement therapy                                      1                      1.1% (1/92)
+   Severe bleeding                                                             4                      4.3% (4/92)
+   Non-elective mitral valve re-intervention                                   1                      1.1% (1/92)
+
+
+2. Primary Effectiveness Endpoint
+The primary effectiveness endpoint results for the randomized cohort are presented in Table 10. The proportion of
+patients with MR ≤ 2+ at 6 months was 96.5% in the PASCAL system arm and 96.8% in the MitraClip arm. The rate
+
+
+
+                                                           22
+difference between the PASCAL system arm and the MitraClip arm was -0.3%, with a one-sided 95% lower confidence
+bound of -6.2%, which was greater than the pre-specified non-inferiority margin of -18%. Thus, the primary
+effectiveness endpoint was met.
+
+
+       Table 10: Proportion of Patients with MR ≤ 2+ at 6 Months (Randomized Cohort) – mITT (Effectiveness)
+                                                    Population
+                          Variable                                             Randomized Cohort (N=180)
+                                                                      PASCAL (N=117)                   MitraClip (N=63)
+ MR ≤ 2+; % (n/N)    *
+                                                                      96.5% (110/114)                     96.8% (60/62)
+ Rate difference (PASCAL - MitraClip)                                                        -0.3%
+ One-sided 95% lower confidence bound        †
+                                                                                             -6.2%
+ Non-inferiority margin                                                                      -18.0%
+ Non-inferiority test                                                                    Success
+ *Of the 117 patients in the PASCAL system mITT (effectiveness) population, data for 3 patients were unavailable for
+ the primary effectiveness analysis, including 2 patients who died prior to reaching the 30-day follow-up and 1
+ patient who was missing their 30-day and 6-month follow-up due to residing outside of the U.S. at the time. Of the
+ 63 patients in the MitraClip mITT (effectiveness) population, data for 1 patient were unavailable for the primary
+ effectiveness analysis due to patient death prior to the 30-day follow-up.
+ †
+     One-sided 95% lower confidence bound was based on unpooled Z test with continuity correction.
+
+
+The primary effectiveness endpoint results for the registry cohort are presented in Table 11. The proportion of patients
+with MR ≤ 2+ at 6 months was 91.0%.
+
+
+        Table 11: Proportion of Patients with MR ≤ 2+ at 6 Months (Registry Cohort) - Implanted Population
+                         Variable                                              Registry Cohort (N=92)
+ MR ≤ 2+; % (n/N)*                                                                  91.0% (81/89)
+ *Of the 92 patients in the Implanted Population of the registry cohort, data for 3 patients were unavailable for the
+ primary effectiveness analysis, including 2 patients who died prior to completing the 30-day follow-up and 1 patient
+ who missed the 30-day and 6-month follow-up visits (patient died on postoperative day 225).
+
+
+3. Secondary Endpoints
+Safety Endpoints
+The results of various pre-defined secondary safety endpoints available at 30 days and 6 months are presented in
+Table 12 and Table 13 for the randomized cohort and registry cohort, respectively.
+
+
+               Table 12: Secondary Safety Endpoints (Randomized Cohort) – mITT (Safety) Population
+                                                                                Rate*
+                Event                            Discharge                     30 Days                       6 Months
+                                     PASCAL            MitraClip       PASCAL       MitraClip         PASCAL        MitraClip
+                                     (N=117)            (N=63)         (N=117)       (N=63)           (N=117)        (N=63)
+ Major adverse events                    -                   -             -             -            6.1% (8, 7)   11.1% (9, 7)
+ All-cause mortality                     -                   -        1.7% (2, 2)   1.6% (1, 1)       5.1% (6, 6)   6.3% (4, 4)
+ Heart failure hospitalization           -                   -         0% (0, 0)    1.6% (1, 1)       1.7% (3, 2)   3.2% (2, 2)
+
+
+
+
+                                                                 23
+                                                                               Rate*
+              Event                             Discharge                    30 Days                          6 Months
+                                      PASCAL          MitraClip      PASCAL        MitraClip        PASCAL         MitraClip
+                                      (N=117)          (N=63)        (N=117)        (N=63)          (N=117)         (N=63)
+ New onset of permanent atrial              -               -        0% (0, 0)     0% (0, 0)              -              -
+ fibrillation
+ Non-elective mitral valve re-              -               -            -                 -       1.8% (2, 2)     1.6% (1, 1)
+ intervention (either
+ percutaneous or surgical)
+ Residual atrial septal defect; %           -               -         72.5%             79.5%         51.0%          62.1%
+ (n/Total N)                                                         (50/69)           (31/39)       (26/51)        (18/29)
+ Transfusion of ≥ 2 units of         0% (0/117)      1.6% (1/63)         -                 -              -              -
+ whole blood or packed red
+ blood cells; % (n/Total N)
+ Gastrointestinal complications             -               -        0% (0, 0)     0% (0, 0)              -              -
+ requiring surgery
+ *Kaplan-Meier rate (no. of events, no. of patients with the event), unless noted otherwise.
+
+
+
+                 Table 13: Secondary Safety Endpoints (Registry Cohort) – Implanted Population
+                                    Event                                                        Rate* (N=92)
+                                                                                 Discharge        30 Days         6 Months
+ Major adverse events                                                                  -              -           12.0% (15,
+                                                                                                                      11)
+ All-cause mortality                                                                   -         2.2% (2, 2)      6.5% (6, 6)
+ Heart failure hospitalization                                                         -         5.5% (6, 5)      6.6% (9, 6)
+ New onset of permanent atrial fibrillation                                            -          0% (0, 0)              -
+ Non-elective mitral valve re-intervention (either percutaneous or                     -              -           1.1% (1, 1)
+ surgical)
+ Residual atrial septal defect; % (n/Total N)                                          -            80.6%            73.7%
+                                                                                                   (50/62)          (28/38)
+ Transfusion of ≥ 2 units of whole blood or packed red blood cells; %              2.2%               -                  -
+ (n/Total N)                                                                      (2/92)
+ Gastrointestinal complications requiring surgery                                      -          0% (0, 0)              -
+ *Kaplan-Meier rate (no. of events, no. of patients with the event), unless noted otherwise.
+
+
+6MWT Distance
+The results for the 6MWT in the randomized cohort are presented in Figure 12. In the PASCAL system arm, the mean
+6MWT distance increased about 30 m at 30 days compared to baseline, which was sustained through 6 months. A
+generally similar trend was observed in the MitraClip arm, with an improvement of about 50 m at 30 days and 40 m at
+6 months.
+
+
+
+
+                                                                24
+          Figure 12: 6MWT Distance by Visit (Randomized Cohort) – mITT (Effectiveness) Population
+
+
+
+
+                               Note: The error bars represent standard deviations.
+QoL
+ KCCQ
+    The results for the KCCQ overall summary score are presented in Figure 13 for the randomized cohort. The mean
+    score increased from 55.6 at baseline to 71.8 at 30 days and 73.8 at 6 months in the PASCAL system arm and from
+    60.0 at baseline to 80.1 at 30 days and 79.0 at 6 months in the MitraClip arm.
+
+
+    Figure 13: KCCQ Overall Summary Score by Visit (Randomized Cohort) – mITT (Effectiveness) Population
+
+
+
+
+                               Note: The error bars represent standard deviations.
+
+
+   SF-36
+    The results for the SF-36 physical component summary score and mental component summary score are
+    presented in Figure 14 and Figure 15, respectively, for the randomized cohort. In the two treatment arms, the
+    mean SF-36 physical component scores increased about 1-4 points at 30 days and 6 months compared to the
+    baseline; the corresponding mean SF-36 mental component scores increased about 2-4 points.
+
+
+
+
+                                                         25
+    Figure 14: SF-36 Physical Component Summary Score by Visit (Randomized Cohort) – mITT (Effectiveness)
+                                                Population
+
+
+
+
+                               Note: The error bars represent standard deviations.
+
+
+
+    Figure 15: SF-36 Mental Component Summary Score by Visit (Randomized Cohort) – mITT (Effectiveness)
+                                              Population
+
+
+
+
+                               Note: The error bars represent standard deviations.
+
+
+    EQ-5D-5L
+     The results for the EQ-5D-5L visual analog score (VAS) are presented in Figure 16 for the randomized cohort. The
+     mean scores in the two treatment arms increased similarly in an approximate range of 8-12 points at 30 days and
+     at 6 months compared to the baseline.
+
+
+
+                                                          26
+   Figure 16: EQ-5D-5L Visual Analog Score by Visit (Randomized Cohort) – mITT (Effectiveness) Population
+
+
+
+
+                                Note: The error bars represent standard deviations.
+
+
+4. Adverse Events
+The site-reported device- or procedure-related serious adverse events that occurred through 6 months in the
+randomized cohort are presented in Table 14.
+
+
+  Table 14: Site-Reported Device- or Procedure-related Serious Adverse Events (Randomized Cohort) – mITT
+                                            (Safety) Population
+                                           30 Days                                      6 Months
+          Event           PASCAL (N=117)         MitraClip (N=63)       PASCAL (N=117)          MitraClip (N=63)
+                           No.      Patients     No.       Patients     No.       Patients      No.      Patients
+                          Events    % (n/N)     Events     % (n/N)     Events     % (n/N)      Events    % (n/N)
+ Acute kidney injury        1         0.9%           0         0.0%       1         0.9%         0             0.0%
+                                     (1/117)                  (0/63)               (1/117)                    (0/63)
+ Anemia                     0         0.0%           1         1.6%       0         0.0%         1             1.6%
+                                     (0/117)                  (1/63)               (0/117)                    (1/63)
+ Atrial fibrillation        2         1.7%           0         0.0%       2         1.7%         0             0.0%
+                                     (2/117)                  (0/63)               (2/117)                    (0/63)
+ Atrioventricular block     1         0.9%           0         0.0%       1         0.9%         0             0.0%
+ second degree                       (1/117)                  (0/63)               (1/117)                    (0/63)
+ Cardiac failure acute      0         0.0%           1         1.6%       0         0.0%         2             3.2%
+                                     (0/117)                  (1/63)               (0/117)                    (2/63)
+ Cardiac procedure          0         0.0%           0         0.0%       0         0.0%         1             1.6%
+ complication                        (0/117)                  (0/63)               (0/117)                    (1/63)
+ Cardiogenic shock          0         0.0%           1         1.6%       0         0.0%         1             1.6%
+                                     (0/117)                  (1/63)               (0/117)                    (1/63)
+ Chest pain                 1         0.9%           0         0.0%       1         0.9%         0             0.0%
+                                     (1/117)                  (0/63)               (1/117)                    (0/63)
+
+
+
+
+                                                         27
+                                           30 Days                                       6 Months
+         Event             PASCAL (N=117)         MitraClip (N=63)        PASCAL (N=117)         MitraClip (N=63)
+                          No.       Patients      No.       Patients      No.       Patients     No.       Patients
+                         Events     % (n/N)      Events     % (n/N)      Events     % (n/N)     Events     % (n/N)
+ Hypervolemia                 0       0.0%           1          1.6%       0         0.0%          1          1.6%
+                                     (0/117)                   (1/63)               (0/117)                  (1/63)
+ Hyponatremia                 1       0.9%           0          0.0%       1         0.9%          0          0.0%
+                                     (1/117)                   (0/63)               (1/117)                  (0/63)
+ Hypotension                  2       1.7%           0          0.0%       2         1.7%          0          0.0%
+                                     (2/117)                   (0/63)               (2/117)                  (0/63)
+ Leukocytosis                 1       0.9%           1          1.6%       1         0.9%          1          1.6%
+                                     (1/117)                   (1/63)               (1/117)                  (1/63)
+ Lip injury                   0       0.0%           1          1.6%       0         0.0%          1          1.6%
+                                     (0/117)                   (1/63)               (0/117)                  (1/63)
+ Lower                        1       0.9%           0          0.0%       1         0.9%          0          0.0%
+ gastrointestinal                    (1/117)                   (0/63)               (1/117)                  (0/63)
+ hemorrhage
+ Mitral valve                 2       1.7%           2          3.2%       3         2.6%          2          3.2%
+ incompetence                        (2/117)                   (2/63)               (3/117)                  (2/63)
+ Muscular weakness            0       0.0%           1          1.6%       0         0.0%          1          1.6%
+                                     (0/117)                   (1/63)               (0/117)                  (1/63)
+ Septic shock                 0       0.0%           1          1.6%       0         0.0%          1          1.6%
+                                     (0/117)                   (1/63)               (0/117)                  (1/63)
+ Small intestinal             0       0.0%           1          1.6%       0         0.0%          1          1.6%
+ obstruction                         (0/117)                   (1/63)               (0/117)                  (1/63)
+ Vascular                     1       0.9%           0          0.0%       1         0.9%          0          0.0%
+ pseudoaneurysm                      (1/117)                   (0/63)               (1/117)                  (0/63)
+
+
+5. Other Study Observations
+MR Severity Grade
+The MR severity grades by visit are presented in Figure 17 for the randomized cohort. The proportion of patients with
+MR ≥ 3+ decreased from 100% at baseline to 2.1% at 6 months in the PASCAL system arm compared to 100% at
+baseline to 1.9% at 6 months in the MitraClip arm.
+
+
+
+
+                                                          28
+         Figure 17: MR Severity Grade by Visit (Randomized Cohort) – mITT (Effectiveness) Population
+
+
+
+
+The MR severity grades by visit, as measured by TTE, in the registry cohort are presented in Figure 18. At 6 months,
+only 9.9% of the patients had MR ≥ 3+ at 6 months compared to 100% at baseline.
+
+
+                 Figure 18: MR Severity Grade by Visit (Registry Cohort) – Implanted Population
+
+
+
+
+NYHA Functional Class
+The NYHA classifications by visit are presented in Figure 19 for the randomized cohort. At baseline, 60.7% of PASCAL
+system patients and 61.9% of MitraClip patients were in NYHA class III/IV. The proportion of patients in NYHA class
+III/IV decreased to 13.9% in the PASCAL system patients and 5.4% in the MitraClip patients at 6 months.
+
+
+
+
+                                                          29
+             Figure 19: NYHA Class by Visit (Randomized Cohort) – mITT (Effectiveness) Population
+
+
+
+
+Echocardiographic Parameters
+Key echocardiographic parameters for the randomized cohort are summarized in Table 15.
+
+
+    Table 15: Echocardiographic Parameters by TTE (Randomized Cohort)- mITT (Effectiveness) Population
+                        Parameter                               Visit                  Summary Statistic*
+                                                                              PASCAL (N=117)      MitraClip (N=63)
+   Left ventricular end-diastolic diameter (LVEDD; mm)         Baseline       57.1 ± 6.54 (117)    57.4 ± 6.50 (63)
+                                                              Discharge   †
+                                                                              54.2 ± 6.72 (111)    56.0 ± 5.77 (59)
+                                                               30 days        53.2 ± 6.58 (108)    54.8 ± 6.43 (59)
+                                                              6 months        51.5 ± 8.02 (89)     53.5 ± 6.39 (50)
+    Left ventricular end-systolic diameter (LVESD; mm)         Baseline       38.3 ± 7.66 (116)    39.8 ± 7.83 (62)
+                                                              Discharge†      38.0 ± 7.62 (108)    40.3 ± 7.44 (58)
+                                                               30 days        37.3 ± 7.21 (106)    40.0 ± 9.80 (58)
+                                                              6 months        36.0 ± 7.25 (88)     37.4 ± 6.92 (49)
+                    Ejection fraction (%)                      Baseline       59.6 ± 8.68 (117)    58.3 ± 9.04 (63)
+                                                              Discharge   †
+                                                                              57.1 ± 7.97 (116)    54.8 ± 8.98 (62)
+                                                               30 days        57.7 ± 7.34 (108)    55.4 ± 8.27 (62)
+                                                              6 months        56.4 ± 7.71 (95)     55.8 ± 7.27 (52)
+      Transmitral antegrade mean gradient (mmHg)               Baseline       2.5 ± 1.14 (113)     2.4 ± 1.06 (59)
+                                                              Discharge   †
+                                                                              3.8 ± 1.54 (115)     3.6 ± 1.36 (62)
+                                                               30 days        3.7 ± 1.67 (108)     3.6 ± 1.56 (62)
+                                                              6 months         3.7 ± 1.68 (92)     3.4 ± 1.33 (51)
+ *Continuous variables: Mean ± SD (n)
+ †
+   Discharge or Day 7, whichever occurred first.
+
+
+
+
+                                                         30
+Cardiovascular Mortality
+The Kaplan-Meier curves for cardiovascular mortality are shown in Figure 20 for the randomized cohort.
+
+
+     Figure 20: Cardiovascular Mortality Through 6 Months (Randomized Cohort) - mITT (Safety) Population
+
+
+
+
+Note: The confidence intervals were calculated without multiplicity adjustment. The adjusted confidence
+intervals could be wider than presented here. As such, confidence intervals are provided to illustrate the
+variability only and should not be used to draw any statistical conclusion.
+Procedural Data
+The general procedural data for the randomized cohort are summarized in Table 16.
+
+
+                      Table 16: General Procedural Data (Randomized Cohort) - AT Population
+ Procedural Data                                                            Summary Statistics*
+                                                                            PASCAL (N=116)        MitraClip
+                                                                                                  (N=63)
+ General anesthesia                                                         100.0% (116/116)      100.0% (63/63)
+ Implant rate   †
+                                                                            100.0% (116/116)      100.0% (63/63)
+ Number of implanted devices                                                1.5 ± 0.57 (116)      1.6 ± 0.68 (63)
+                                                                             1.0 (1.0, 3.0)        2.0 (1.0, 3.0)
+ 1                                                                          54.3% (63/116)        47.6% (30/63)
+ 2                                                                          42.2% (49/116)        41.3% (26/63)
+ 3                                                                          3.4% (4/116)          11.1% (7/63)
+ Total procedure time (min)   ‡
+                                                                            101.0 ± 49.42         84.3 ± 37.14 (62)
+                                                                            (115)                  79.0 (25.0, 174.0)
+                                                                             88.0 (33.0, 357.0)
+ Device time (min)§                                                         71.9 ± 45.27 (116)    50.0 ± 31.72 (61)
+                                                                             59.5 (6.0, 232.0)     41.0 (5.0, 144.0)
+
+
+
+
+                                                         31
+ Procedural Data                                                                Summary Statistics*
+                                                                                PASCAL (N=116)        MitraClip
+                                                                                                      (N=63)
+ Fluoroscopy duration (min)                                                     26.3 ± 15.99 (114)    22.9 ± 14.39 (63)
+                                                                                 23.0 (3.0, 79.0)      20.0 (0.0, 75.0)
+ Total length of stay in days for the index hospitalization (from procedure     2.2 ± 2.82 (116)      1.8 ± 1.45 (63)
+ date)                                                                           1.0 (1.0, 20.0)       1.0 (0.0, 7.0)
+ *Continuous variables: Mean ± SD (n); median (min, max). Categorical variables: % (n/Total N).
+ †
+   Implant rate: % of patients who had study device implanted, deployed as intended, and delivery system retrieved
+ successfully.
+ ‡
+   Total procedure time: from procedure start time (femoral vein puncture/skin incision) to femoral vein access
+ closure.
+ §
+   Device time: from implant system insertion to removal.
+
+
+
+12.2    CLASP II TR trial
+
+
+   A. Study Design
+
+
+   Patients were enrolled between December 11, 2019, and December 19, 2024. The database for this Panel Track
+   PMA Supplement reflected data collected through December 19, 2025, and included 450 patients. There were 58
+   investigational sites in the US and Canada.
+
+
+   The CLASP II TR trial was a prospective, multicenter, randomized (2:1), controlled study comparing transcatheter
+   tricuspid valve repair using the PASCAL Precision system plus OMT (device group) vs. OMT alone (control
+   group).
+
+
+   The CLASP II TR trial employed a Central Screening Committee (CSC) to ensure patient suitability for enrollment,
+   an independent Data Safety Monitoring Board (DSMB) to oversee safety and compliance, a Clinical Events
+   Committee (CEC) to adjudicate endpoint-related events, and an Echocardiography Core Laboratory (ECL) to
+   independently analyze all echocardiograms.
+
+
+   1. Clinical Inclusion and Exclusion Criteria
+
+        Enrollment in the CLASP II TR trial was limited to patients who met the following inclusion criteria:
+
+
+           Eighteen (18) years of age or older.
+           Despite OMT per the local Heart Team, patient has signs of TR, symptoms from TR, or prior heart failure
+            hospitalization from TR. Patient must be on OMT per the local Heart Team at the time of TR assessment
+            for trial eligibility (via transthoracic echocardiogram (TTE)). OMT includes stable oral diuretic medications
+            unless patient has a documented history of intolerance or a documented contraindication.
+           Functional and/or degenerative TR graded as severe or greater on TTE assessed by the ECL.
+           New York Heart Association (NYHA) Class II-IVa or heart failure hospitalization in the prior 12 months.
+           Patient is at an intermediate or greater estimated risk of mortality for tricuspid valve surgery as
+            determined by the cardiac surgeon with concurrence by the local Heart Team.
+           Patient is able and willing to give informed consent, follow protocol procedures, and comply with follow-
+            up visit requirements.
+
+
+
+
+                                                           32
+Patients were not permitted to be enrolled in the CLASP II TR trial if they met any of the following exclusion
+criteria:
+
+
+   Tricuspid valve anatomy not evaluable by TTE or transesophageal echocardiography (TEE).
+   Tricuspid valve anatomy precludes proper device deployment and function, including but not limited to:
+     Evidence of moderate to severe calcification in the grasping area;
+     Excessive chordae structure in the grasping area;
+     Presence of perforation in the grasping area;
+     Severe leaflet tethering or immobile leaflet.
+   In the opinion of the investigator, access to the right atrium with a 22 Fr guide sheath is deemed not
+    feasible (e.g. deep vein thrombosis (DVT), occluded femoral veins).
+   Left ventricular ejection fraction (LVEF) ≤ 25%.
+   Significant intra-cardiac mass, thrombus, or vegetation per ECL assessment.
+   Echocardiographic evidence of severe right ventricular dysfunction per ECL assessment.
+   Primary non-degenerative tricuspid disease (e.g., carcinoid, rheumatic, endocarditis, iatrogenic, tricuspid
+    stenosis).
+   Previous tricuspid valve repair or replacement that would interfere with placement of the PASCAL implant.
+   Presence of trans-tricuspid pacemaker or defibrillator leads which meet one of the following:
+     Would prevent proper TR reduction due to interaction of the lead with the leaflets;
+     Were implanted in the right ventricle (RV) within the last 90 days prior to enrollment.
+   Severe aortic, mitral and/or pulmonic valve stenosis and/or regurgitation.
+   Known history of untreated severe symptomatic carotid stenosis (> 50% by ultrasound) or asymptomatic
+    carotid stenosis (> 70% by ultrasound).
+   Suspicion of pericardial adhesions that may preclude leaflet approximation (e.g., post pericarditis,
+    constrictive pericarditis, calcifications visible on imaging).
+   Hemodynamically significant pericardial effusion.
+   Presence of infiltrative cardiomyopathy or valvulopathy (including carcinoid, amyloidosis, sarcoidosis,
+    hemochromatosis) or significant congenital heart disease, including, but not limited to, atrial septal defect,
+    RV dysplasia, and arrhythmogenic RV.
+   Clinically significant, untreated coronary artery disease requiring revascularization, unstable angina,
+    evidence of acute coronary syndrome, recent myocardial infarction (per World Health Organization
+    definition).
+   Active gastrointestinal (GI) bleeding.
+   Any of the following cardiovascular procedures:
+     Percutaneous coronary, intracardiac, or endovascular intervention within the last 30 days prior to
+         enrollment;
+     Carotid surgery within 30 days prior to enrollment;
+     Direct current cardioversion within the last 30 days prior to enrollment;
+     Leadless RV pacemaker implant within the last 30 days prior to enrollment;
+     Cardiac surgery within 90 days prior to enrollment.
+   Need for emergent or urgent surgery for any reason, any planned cardiac surgery within the next 12
+    months (365 days), or any planned percutaneous cardiac procedure within the next 90 days.
+   Hypotension (systolic blood pressure < 90 mmHg) or requirement for inotropic support or hemodynamic
+    support device.
+   Resting systolic blood pressure < 90 or > 160mmHg after repeated measurements
+   Despite being on OMT per the local Heart Team, any of the following:
+     Pulmonary arterial systolic pressure (PASP) > 60 mmHg by echo doppler (unless right heart
+         catheterization (RHC) demonstrates PASP ≤ 70 mmHg);
+     PASP > 70 mmHg by RHC;
+     Pulmonary vascular resistance (PVR) > 5 Wood units by RHC (unless PVR ≤ 5 Wood units and systolic
+         blood pressure > 85 mmHg after vasodilator challenge).
+
+
+
+
+                                                   33
+       Patient with refractory heart failure requiring advanced intervention; that is, patient has or will need a left
+        ventricular assist device or transplantation (American College of Cardiology/American Heart Association
+        Stage D heart failure).
+       Deep vein thrombosis (DVT) or pulmonary embolism in the last 90 days.
+       In the opinion of the investigator, access to and through the femoral vein/inferior vena cava (IVC) with a
+        guide sheath is deemed not feasible (e.g., occluded femoral veins, occluded or thrombosed IVC filter).
+       Recent stroke.
+       Modified Rankin Scale ≥ 4 disability.
+       Severe renal insufficiency with estimated glomerular filtration rate (eGFR) ≤ 25 mL/min/1.73m2 or
+        requiring renal replacement therapy.
+       Patients with hepatic insufficiency or cirrhosis with Child-Pugh score Class C.
+       Patient is oxygen-dependent or requires continuous home oxygen.
+       Chronic anemia with transfusion dependency or Hgb < 9 g/dL not corrected by transfusion.
+       Thrombocytopenia (platelet count < 75,000/mm3) or thrombocytosis (platelet count > 750,000/mm3) at
+        the point of enrollment.
+       Known bleeding or clotting disorders or patient refuses blood transfusion.
+       Active endocarditis within the last 90 days or Infection requiring antibiotic therapy (oral or intravenous)
+        within the last 14 days.
+       Pregnant, breastfeeding, or planning pregnancy within the next 12 months (365 days).
+       Patients in whom a TEE is contraindicated or cannot be completed.
+       Untreatable hypersensitivity or contraindication to any of the following:
+         All oral anticoagulant and antiplatelet therapy;
+         Heparin and Bivalirudin;
+         Nitinol Alloys (Nickel and Titanium);
+         Contrast media.
+       Patient is currently participating in another investigational biologic, drug, or device clinical study.
+       Concurrent medical condition with a life expectancy of less than 12 months (365 days) in the judgment of
+        the investigator.
+       Any condition, in the opinion of the investigator, making it unlikely the patient will be able to complete all
+        protocol procedures and follow-up visits.
+       Patient has other medical, social, or psychological conditions that preclude appropriate consent and
+        follow-up, or the patient is under guardianship.
+       Any patient considered to be vulnerable.
+
+
+2. Follow-up Schedule
+
+    The follow-up time points included 30 days, 3 months (select health status questionnaires only), 6 months, 1
+    year, and annually thereafter through 5 years post procedure. The device group patients were also assessed
+    intra-procedurally, within 12–24 hours post-procedure, and at discharge (or 7 days post index procedure,
+    whichever occurred first).
+
+
+    Baseline and follow-up assessments included physical assessments (e.g., physical examination, 6 minute walk
+    test [6MWT], volume overload assessment), medical history, laboratory tests, imaging studies, and health status
+    surveys. Adverse events and complications were recorded at all visits.
+
+
+3. Clinical Endpoints
+
+    Primary Endpoint
+
+
+    The primary endpoint was a hierarchical composite of the following components:
+
+
+                                                        34
+       All-cause mortality
+       Durable right ventricular assist device (RVAD) implantation or heart transplant
+       Tricuspid valve surgery or tricuspid intervention (elective or non-elective)
+       Number of heart failure hospitalizations
+       Health status improvement (as measured by the Kansas City Cardiomyopathy Questionnaire overall
+        summary score [KCCQ-OSS])
+
+
+The primary endpoint was originally to be assessed at 2 years. It was later changed to 1 year and eventually 6
+months due to concerns about attrition bias observed in control patients as a result of commercial
+transcatheter tricuspid valve repair and replacement devices becoming available in 2024.
+
+
+The null (H0) and alternative (H1) hypotheses for the primary endpoint were as follows:
+
+
+    H0: None of the primary endpoint components is affected by the treatment
+    H1: At least one component of the primary endpoint is improved by the treatment
+
+
+The alternative hypothesis that the device group was superior to the control group in at least one component
+of the primary endpoint was tested using the Finkelstein-Schoenfeld (F-S) methodology (Finkelstein et al. 1999).
+
+
+In addition to the F-S methodology, the unmatched win ratio approach (Pocock et al. 2012) was used as a
+supplementary analysis of the primary endpoint.
+
+
+A sample size of 450 randomized patients was simulated to provide greater than 85% power to reject the null
+hypothesis at a one-sided significance level of 2.5%.
+
+
+Secondary Endpoints
+
+
+After the primary endpoint was met, the following secondary effectiveness endpoints were tested using the
+hierarchical testing method:
+
+
+       Change in KCCQ-OSS from screening/baseline to 3 months
+       Reduction in TR grade by at least one grade at 6 months
+       Change in KCCQ-OSS from screening/baseline to 6 months
+       Reduction in TR grade by at least one grade at 1 year
+       Change in KCCQ-OSS from screening/baseline to 1 year
+
+The secondary safety endpoints were analyzed in the device group as a composite endpoint of Major Adverse
+Events (MAEs) at 30 days, including cardiovascular mortality, myocardial infarction, stroke, new need for renal
+replacement therapy, severe bleeding, non-elective tricuspid valve re-intervention (percutaneous or surgical),
+major access site and vascular complications, major cardiac structural complications due to access related issues,
+and SLDA.
+
+
+Additional secondary endpoints included assessment of reduction in TR severity by TEE pre- and post-implant
+in the procedure room as well as clinical and functional endpoints assessed at 12 months and annually until 5
+years post-procedure.
+
+
+
+
+                                                   35
+    Additional Outcomes
+
+
+    Additional outcomes included the following:
+
+
+           Echocardiographic parameters of tricuspid valve and cardiac function
+           Clinical and functional parameters
+           Quality of life parameters
+           Laboratory parameters
+           Economic endpoints
+
+
+B. Accountability of PMA Cohort
+
+
+At the time of database extract, a total of 450 patients were randomized in the trial, including 302 patients in the
+device group and 148 patients in the control group. The disposition of these patients through 1 year is detailed in
+Figure 21.
+
+
+
+
+    Figure 21. Patient Disposition Through 1 Year.
+
+
+
+
+                                                      36
+   The analysis populations included: Intent-to-Treat (ITT), Modified Intent-to-Treat (mITT) (Safety), mITT
+   (Effectiveness), As-Treated (AT), and Per-Protocol (PP), as defined in Table 17. The number of patients in the mITT
+   (Safety) and the mITT (Effectiveness) populations are identical; thus, the two populations are referred to as the mITT
+   population hereafter. The primary analysis was conducted on the mITT population.
+
+
+Table 17: Analysis Populations
+
+                                                                                                    Number of Patients
+    Analysis Population                                    Definition                               Device         Control
+                                                                                                    Group          Group
+Intent-to-Treat (ITT)          All randomized patients. Analysis was based on treatment              302            148
+                               arm patients were randomized to.
+Modified Intent-to-Treat       All ITT patients for whom the study procedure was                     294            148
+(Safety) – mITT (Safety)       attempted (defined as skin incision for the investigational
+                               device) in the device group, or who continued optimal
+                               medical therapy in the control group. Analysis was based on
+                               the treatment arm to which patients were randomized.
+Modified Intent-to-Treat       All mITT (Safety) patients for whom the study device was              294            148
+(Effectiveness) – mITT         attempted (defined as guide sheath or steerable guide
+(Effectiveness)                insertion into the femoral vein) in the device group, or who
+                               continued optimal medical therapy in the control group.
+                               Analysis was based on the treatment arm to which patients
+                               were randomized.
+As-Treated (AT)                All mITT (Effectiveness) patients for whom the study device           272            148
+                               was attempted and successfully implanted at procedure
+                               completion (device group), or who continued optimal
+                               medical therapy (control group). Analysis was based on the
+                               actual treatment received.
+
+
+Per-Protocol (PP)              All AT population patients with no major protocol deviations          272            147
+                               related to inclusion/exclusion criteria that impact primary
+                               study outcomes, who received treatment as randomized.
+
+
+
+   At the time of database lock, of the randomized patients eligible for the 6-month visit, 95.3% in the device group
+   and 93.1% in the control group completed the visit, as shown in Table 18.
+
+
+      Table 18. Visit Compliance - mITT Population.
+
+                                           30 Days                       6 Months                   1 Year
+                                   Device        Control           Device       Control    Device           Control
+                                   Group         Group             Group        Group      Group            Group
+                                  (N=294)       (N=148)           (N=294)      (N=148)    (N=294)          (N=148)
+      Ineligible for visit            2               4             20              18        41             28
+      Eligible for visit   *
+                                     292             144            274             130       253            120
+
+
+
+
+                                                             37
+                                             30 Days                     6 Months                      1 Year
+                                      Device         Control         Device         Control     Device        Control
+                                      Group          Group           Group          Group       Group         Group
+                                     (N=294)        (N=148)         (N=294)        (N=148)     (N=294)       (N=148)
+          Follow-up visit              97.6%         90.3%            95.3%          93.1%       98.0%         95.8%
+          compliance†                (285/292)     (130/144)        (261/274)      (121/130)   (248/253)     (115/120)
+         *
+           Patients were eligible if they were alive, did not exit the study, and completed the visit or remained in
+         their visit window. Follow-up windows: 30-day (23–37 days), 6-month (150–210), 1-year (320–410).
+         †
+           Categorical variables: % (no./total no.).
+
+
+       C. Study Population Demographics and Baseline Characteristics
+
+
+       The demographics and baseline characteristics of the study population, as summarized in Table 19 are typical for a
+       tricuspid valve transcatheter edge-to-edge repair study performed in the U.S. Overall, the two treatment groups
+       were well balanced in key demographics and medical history, with numerical differences in some factors such as the
+       prevalence of hypertension (83.3% in the device group vs. 91.2% in the control group).
+
+
+Table 19. Patient Demographics and Baseline Characteristics - mITT Population.
+
+                                                                                         Summary Statistics*
+          Demographics and Baseline Characteristics                         Device Group                   Control Group
+                                                                              (N=294)                        (N=148)
+Demographics
+Age (years)                                                                79.1 ± 7.28 (294)               80.2 ± 6.73 (148)
+Sex at birth
+ Female                                                                    48.0% (141/294)                 49.3% (73/148)
+ Male                                                                      52.0% (153/294)                 50.7% (75/148)
+Race
+ American Indian or Alaskan Native                                              0.0% (0/286)                 0.0% (0/145)
+ Asian                                                                      4.2% (12/286)                    4.8% (7/145)
+ Black or African American                                                      1.7% (5/286)                 6.2% (9/145)
+ Native Hawaiian or Other Pacific Islander                                      0.7% (2/286)                 2.1% (3/145)
+ White                                                                     93.4% (267/286)                 86.9% (126/145)
+ Other                                                                          0.0% (0/286)                 0.0% (0/145)
+ Multiple                                                                       0.0% (0/286)                 0.0% (0/145)
+Body mass index (kg/m ) 2
+                                                                           26.6 ± 5.30 (293)               26.7 ± 5.25 (148)
+Medical history
+ Atrial fibrillation                                                       91.8% (270/294)                 91.2% (135/148)
+ Chronic obstructive pulmonary disease                                      16.7% (49/294)                 14.2% (21/148)
+ Conventional pacemaker or ICD                                              13.3% (39/294)                 14.9% (22/148)
+ Cardiac resynchronization therapy                                              2.4% (7/294)                 0.7% (1/148)
+ Leadless pacemaker or ICD                                                  5.4% (12/222)                    6.1% (7/114)
+ Dyslipidemia or hyperlipidemia                                            75.9% (223/294)                 77.7% (115/148)
+
+
+
+
+                                                               38
+                                                                             Summary Statistics*
+            Demographics and Baseline Characteristics             Device Group               Control Group
+                                                                    (N=294)                    (N=148)
+ Hypertension (including treated)                                 83.3% (245/294)            91.2% (135/148)
+ Cirrhosis                                                         8.2% (24/294)              9.5% (14/148)
+ Other liver disease                                               9.2% (27/294)              7.4% (11/148)
+ Renal insufficiency or failure                                   68.0% (200/294)            68.2% (101/148)
+ Peripheral arterial disease                                       9.9% (29/294)              5.4% (8/148)
+ Aortic valve surgery/intervention                                16.3% (48/294)             16.2% (24/148)
+ Mitral valve surgery/intervention                                21.8% (64/294)             23.6% (35/148)
+ Cardiomyopathy                                                   19.0% (56/294)             25.7% (38/148)
+ Myocardial infarction (including STEMI, NSTEMI, or UNK)           9.5% (28/294)             10.1% (15/148)
+ Stroke                                                           14.6% (43/294)             15.5% (23/148)
+ Percutaneous coronary intervention/stent                         16.7% (49/294)             13.5% (20/148)
+ Pneumonia                                                        13.9% (41/294)             10.1% (15/148)
+ Cancer/malignancy (active or remission)                          18.4% (54/294)             19.6% (29/148)
+ HF hospitalization history within the last 12 months             29.6% (87/294)             23.0% (34/148)
+Echocardiography measurements
+TR severity†
+ Severe                                                           58.2% (171/294)            57.4% (85/148)
+ Massive                                                          26.9% (79/294)             29.7% (44/148)
+ Torrential                                                       15.0% (44/294)             12.8% (19/148)
+TR etiology
+ Functional                                                       77.1% (225/292)            75.0% (111/148)
+ Degenerative                                                      7.2% (21/292)              6.1% (9/148)
+ Mixed                                                            15.4% (45/292)             16.9% (25/148)
+ Lead-related                                                      0.3% (1/292)               1.4% (2/148)
+ Indeterminate                                                     0.0% (0/292)               0.7% (1/148)
+Tricuspid valve coaptation gap (septo-lateral) (mm)               5.1 ± 2.13 (71)             5.0 ± 1.81 (34)
+Health status
+KCCQ-OSS                                                         57.0 ± 22.91 (292)         59.5 ± 22.14 (148)
+6MWD (meters)                                                   257.6 ± 111.64 (293)       269.6 ± 109.91 (148)
+New York Heart Association class
+ Class I                                                           0.0% (0/294)               0.0% (0/148)
+ Class II                                                         40.8% (120/294)            42.6% (63/148)
+ Class III                                                        58.8% (173/294)            56.8% (84/148)
+ Class IV                                                          0.3% (1/294)               0.7% (1/148)
+STS mortality score (mitral valve repair) (%)                     7.6 ± 5.99 (294)           7.3 ± 5.38 (148)
+EuroSCORE II (%)                                                  5.0 ± 3.62 (294)           5.0 ± 3.54 (148)
+CSHA clinical frailty scale
+ Non-frail to mildly frail (1-5)                                  94.9% (277/292)            94.6% (140/148)
+
+
+                                                           39
+                                                                                    Summary Statistics*
+         Demographics and Baseline Characteristics                       Device Group                 Control Group
+                                                                           (N=294)                      (N=148)
+ Moderately to severely frail (6-9)                                      5.1% (15/292)                  5.4% (8/148)
+Katz activities of daily living score                                   5.9 ± 0.46 (292)              5.9 ± 0.40 (148)
+Medication use
+ Beta blockers                                                          72.1% (212/294)               76.4% (113/148)
+ ACE-I or ARBs or ARNI                                                  39.1% (115/294)               42.6% (63/148)
+ Vasodilators                                                            9.9% (29/294)                 8.8% (13/148)
+ Diuretics                                                              98.0% (288/294)               98.6% (146/148)
+ SGLT2 inhibitor                                                        19.7% (58/294)                17.6% (26/148)
+ICD: implantable cardioverter defibrillator; STEMI: ST-segment elevation myocardial infarction; NSTEMI: Non-ST-segment
+elevation myocardial infarction; UNK: Unknown; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire overall summary
+score; 6MWD: 6-minute walk distance; STS: Society of Thoracic Surgeons; TR: tricuspid regurgitation; EuroSCORE: European
+System for Cardiac Operative Risk Evaluation; CSHA: Canadian Study of Health and Aging; ACE-Is: angiotensin-converting
+enzyme inhibitors; ARBs: angiotensin II receptor blockers; ARNIs: angiotensin receptor-neprilysin inhibitors; SGLT2: sodium-
+glucose cotransporter-2.
+*
+  Categorical variables: % (no./total no.); continuous variables: mean ± standard deviation (total no.).
+†
+  TR severity was evaluated on the 5-grade scale by Hahn et al. (2017).
+
+
+      D. Safety and Effectiveness Results
+
+
+      1. Primary Endpoint
+
+     The primary endpoint results are presented in Table 20. The F-S test statistic result was 4.527, with a 1-
+     sided p-value of <0.001, which is less than the 1-sided significance level of 0.025. Thus, the primary
+     endpoint was met, indicating that the device group was superior to the control group.
+   Table 20. Primary Endpoint Analysis - mITT Population.
+                                                           p-Value        Significance Level (1-
+        Primary Endpoint                Test Statistic                                                      Result
+                                                          (1-sided)               sided)
+   Finkelstein-Schoenfeld                                                                                Superiority
+                                            4.527           <.001                   0.025
+   analysis                                                                                             endpoint met
+
+      The result of the primary endpoint analysis using the unmatched win ratio approach is shown in Figure
+      22, which shows that the primary endpoint win was driven by the improvement in KCCQ-OSS.
+
+
+
+
+                                                            40
+   Figure 22. Primary Endpoint Result at 6 Months by the Win Ratio Approach. RVAD: right
+   ventricular assist device; HFH: heart failure hospitalization; KCCQ-OSS: Kansas City Cardiomyopathy
+   Questionnaire overall summary score.
+
+
+
+
+The results of the primary endpoint analysis using the AT and PP Populations are shown in Table 21. The
+primary endpoint was met for both analysis populations.
+
+               Table 21. Primary Endpoint Analyses – AT and PP Populations.
+                                              F-S Statistics             Win Ratio
+                 Analysis Population
+                                            (1-sided P-value)            [95% CI]
+                    AT Population             5.004 (<.001)           2.17 [1.60, 2.93]
+                    PP Population             4.920 (<.001)           2.14 [1.58, 2.90]
+
+The results of the individual components of the primary endpoint are summarized in Table 22. There is an
+imbalance in all-cause mortality and cardiovascular mortality between the two study groups, which was
+aggravated by disproportionate number of control patients with greater co-morbidities that withdrew or
+received a commercial tricuspid valve device.
+
+
+
+
+                                                    41
+Table 22. Results of the Primary Endpoint Components at 6 Months - mITT Population
+
+                                                                      Results*
+               Component                              Device Group                      Control Group
+                                                        (N=294)                           (N=148)
+All-cause mortality                                 5.6% [3.5%, 9.0%]                 2.3% [0.7%, 6.9%]
+  Cardiovascular mortality                          3.9% [2.2%, 6.9%]                 1.5% [0.4%, 6.0%]
+Durable RVAD implantation or heart
+                                                     0.0% [0.0%, 1.1%]               0.0% [0.0%, 2.4%]
+transplant†
+Tricuspid valve surgery or tricuspid
+                                                     2.8% [1.4%, 5.5%]               3.7% [1.6%, 8.7%]
+intervention (elective or non-elective)
+Heart failure hospitalizations                      8.8% [6.0%, 12.7%]              5.8% [2.9%, 11.2%]
+  Annualized rate                                     0.30 [0.22, 0.41]               0.22 [0.14, 0.37]
+Change in KCCQ-OSS from baseline                     16.4 ± 22.60 (255)               4.8 ± 16.15 (119)
+RVAD: right ventricular assist device; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire overall
+summary score.
+*
+ Categorical variables: Kaplan-Meier estimated rate [95% CI] or annualized rate [95% CI];
+continuous variables: mean ± standard deviation (total no.). Confidence intervals (CIs) are provided for
+information purposes only without multiplicity adjustment.
+†
+  No observed events of durable RVAD implantation or heart transplant: to represent uncertainty, CIs were
+calculated using the Rule of Three Method based on the number of patients at risk at 6 months.
+
+
+  2. Secondary Effectiveness Endpoints
+
+  The results of the hierarchically tested secondary effectiveness endpoints are presented in Table 23. All
+  endpoints were met; the device group demonstrated superiority over the control group in KCCQ-OSS
+  improvement and in TR reduction by ≥ 1 grade.
+
+Table 23. Results of Hierarchically Tested Secondary Effectiveness Endpoints – mITT Population.
+                                                                        Difference        P-
+  Secondary Endpoint           Device Group         Control Group                                 Result
+                                                                          /Ratio         Value
+Change in KCCQ-OSS
+                                20.7 ± 22.50            5.7 ± 17.07         15.0                 Endpoint
+from screening/ baseline                                                                 <.001
+                                   (267)                   (130)           [11.0]                  met
+to 3 months*
+Reduction in TR grade by
+                                   86.0%                  40.0%            46.0%                 Endpoint
+at least one grade at 6                                                                  <.001
+                                 (221/257)               (46/115)         [35.5%]                  met
+months†
+Change in KCCQ-OSS
+                                16.4 ± 22.60            4.8 ± 16.15                              Endpoint
+from screening/ baseline                                                11.6     [7.5]   <.001
+                                   (255)                   (119)                                   met
+to 6 months*
+Reduction in TR grade by
+                                   82.6%                 40.9%                                   Endpoint
+at least one grade at 1                                                   6.9 [4.2]      <.001
+                              [77.2%, 86.9%]        [32.3%, 50.1%]                                 met
+year‡,§
+Change in KCCQ-OSS
+                                    16.9                    4.6                                  Endpoint
+from screening/ baseline                                                12.3     [7.8]   <.001
+                                [14.3, 19.4]             [0.9, 8.3]                                met
+to 1 year‡,‖
+
+
+                                                   42
+                                                                           Difference      P-
+      Secondary Endpoint               Device Group          Control Group                         Result
+                                                                             /Ratio      Value
+KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire overall summary score; TR: tricuspid
+regurgitation. A clinical equivalence threshold of 5 points was used when the KCCQ-OSSs were
+compared.
+*
+  Mean ± standard deviation (total no.); mean difference [97.5% lower bound]; one-sided t-test with un-
+pooled variances.
+†
+  no./total no. (%); difference in proportions [97.5% lower bound]; one-sided Fisher’s exact test.
+‡
+  For endpoints assessed at 1 year, analyses were performed using imputed datasets generated from the
+Bayesian imputation. Results from different imputations were aggregated across imputations to yield the
+combined results.
+§
+  Estimated proportions [95% CI]; estimated odds ratio [97.5% lower bound]; logistic regression model
+with treatment as the covariate.
+‖
+  LS-means [95% CI] from linear regression model with treatment as the covariate; estimated mean
+difference [97.5% lower bound]; linear regression model with treatment as the covariate.
+
+      3. Secondary Safety Endpoints
+
+      The results of the secondary safety endpoint of MAEs at 30 days are summarized in Table 24.
+
+Table 24. Results of the Secondary Safety Endpoint of Major Adverse Events at 30 Days - mITT Population.
+
+                                             Event*                                                Result†
+Composite major adverse event                                                                   6.9% (20/290)
+    Cardiovascular mortality                                                                    0.3% (1/290)
+    Myocardial infarction                                                                       0.0% (0/290)
+    Stroke                                                                                      0.3% (1/290)
+    New need for renal replacement therapy                                                      0.0% (0/290)
+    Severe bleeding                                                                             3.1% (9/290)
+    Non-elective tricuspid valve re-intervention, percutaneous or surgical                       0.0% (0/290)
+    Major access site and vascular complications                                                 1.0% (3/290)
+    Major cardiac structural complications due to access related issues                          0.0% (0/290)
+    Single leaflet device attachment                                                            3.4% (10/290)
+*
+ All events were CEC-adjudicated except for single leaflet device attachment, which was adjudicated by the
+Echocardiography Core Laboratory.
+†
+    % (no./total no.)
+
+      4. Additional Secondary Endpoints and Outcomes
+
+      TR Severity Grade
+
+      The TR severity grades by visit are presented in Figure 23. In the device group, reduction to moderate or
+      less TR was observed in 80.9%, 78.6%, and 79.9% of patients at 30 days, 6 months, and 1 year,
+      respectively. In comparison, the proportion of patients with moderate or less TR in the control group was
+      14.0%, 20.9%, and 30.4% at 30 days, 6 months, and 1 year, respectively.
+
+
+
+                                                            43
+          Figure 23. Tricuspid Regurgitation Grade by Visit – mITT Population.
+
+
+The details of TR grade changes pre- and post-implant procedure, as assessed by TEE in the procedure room,
+are shown in Table 25. Overall, 89.1% of patients had at least a 1-grade reduction in TR post-implant procedure.
+
+
+          Table 25. Tricuspid Regurgitation Grade Changes Pre- and Post-implant
+          Procedure Per Transesophageal Echocardiogram in the Procedure Room -
+          mITT Population.
+
+                     Tricuspid Regurgitation
+                                                                        Result*
+                          Grade Change
+          5 grade reduction                                           0.0% (0/274)
+          4 grade reduction                                           1.1% (3/274)
+          3 grade reduction                                         13.1% (36/274)
+          2 grade reduction                                         41.6% (114/274)
+          1 grade reduction                                         33.2% (91/274)
+          No change                                                  9.5% (26/274)
+          1 grade increase                                            1.5% (4/274)
+          2 grade increase                                            0.0% (0/274)
+          3 grade increase                                            0.0% (0/274)
+          4 grade increase                                            0.0% (0/274)
+          *
+           % (no./total no.). Only patients with evaluable echocardiogram were included.
+
+
+
+
+                                                  44
+ KCCQ Score
+
+ The KCCQ-OSS results are presented in Figure 24. The mean score increased substantially from 57.0
+ at baseline to 74.7 at 30 days and 76.4 at 1 year in the device group, while remaining mostly
+ unchanged from baseline (59.5) to 30 days (62.4) and increasing modestly at 6 months (68.4) in the
+ control group.
+
+
+
+
+       Figure 24. KCCQ Overall Summary Score by Visit – mITT Population. KCCQ-OSS:
+       Kansas City Cardiomyopathy Questionnaire overall summary score. The error bars
+       represent standard deviations.
+
+
+
+Short Form Health Survey (SF-36) Score
+
+The results for the SF-36 physical component summary score and mental component summary score
+are presented in Figure 25. The mean physical component score increased by 4.0 points from baseline
+to 1 year in the device group, compared to only 1.2 points in the control group. Similarly, the mean
+mental component score increased by 5.2 points in the device group, compared to only 1.1 points in
+the control group.
+
+
+
+
+                                              45
+          A. Physical Component Summary Score
+
+
+
+
+          B. Mental Component Summary Score
+
+
+
+
+      Figure 25. SF-36 Summary Score by Visit – mITT Population. The error bars
+      represent standard deviations.
+
+
+
+
+NYHA Functional Class
+
+The NYHA functional class results by visit are presented in Figure 26. At baseline, 59.1% of patients
+in the device group and 57.5% of patients in the control group were in NYHA class III/IV. At 1 year,
+the proportion of patients in NYHA class III/IV decreased to 13.6% in the device group compared to
+31.9% in the control group.
+
+
+
+
+                                             46
+                      Figure 26. NYHA Functional Class by Visit – mITT Population.
+
+
+       Echocardiographic Parameters
+
+       Key echocardiographic (TTE) parameters are presented in Table 26. Baseline measurements of the
+       echocardiographic parameters were similar between the two treatment groups. Improvements were
+       generally observed at 1 year in the device group, whereas the control group experienced little
+       improvement.
+
+Table 26. Key Echocardiographic Parameters – mITT Population.
+
+                                                                Summary Statistics†
+                                            Device Group                                 Control Group
+        Variable
+                                              (N=294)                                      (N=148)
+                                  Baseline                 1 Year              Baseline                  1 Year
+
+TR PISA regurgitant             38.2 ± 12.88                                 38.6 ± 12.82          35.2 ± 16.76
+                                                    23.0 ± 12.53 (179)
+volume (2D) (mL)                    (290)                                        (146)                    (97)
+                                0.49 ± 0.172                                 0.49 ± 0.185          0.48 ± 0.240
+TR PISA EROA (2D) (cm²)                             0.28 ± 0.176 (180)
+                                    (290)                                        (146)                    (97)
+Tricuspid annulus
+                                 4.5 ± 0.66             4.2 ± 0.68            4.5 ± 0.71
+diameter (end-diastole,                                                                           4.5 ± 0.75 (108)
+                                    (292)                   (241)                (145)
+apical 4Ch) (cm)
+TV diastolic mean gradient       1.1 ± 0.58             1.9 ± 1.06            1.1 ± 0.55            1.2 ± 0.82
+(CW) (mmHg)                         (278)                   (237)                (141)                   (110)
+TR vena contracta width*         1.3 ± 0.38                                   1.2 ± 0.36            1.1 ± 0.46
+                                                    0.68 ± 0.338 (234)
+(cm)                                (290)                                        (147)                   (112)
+
+
+
+                                                           47
+                                                                    Summary Statistics†
+                                                Device Group                                 Control Group
+            Variable
+                                                  (N=294)                                      (N=148)
+                                      Baseline                 1 Year              Baseline                  1 Year
+                                     4.3 ± 1.22                                   4.3 ± 1.39              4.2 ± 1.30
+Cardiac output (L/min)                                   4.3 ± 1.17 (240)
+                                        (284)                                        (145)                   (111)
+                                    151.7 ± 90.40                                149.5 ± 82.11
+RA volume (mL)                                         142.6 ± 97.42 (235)                           155.6 ± 84.50 (111)
+                                        (287)                                        (144)
+RV fractional area change            33.6 ± 5.92           32.7 ± 5.14            34.2 ± 5.46             33.6 ± 5.42
+(%)                                     (284)                   (219)                (143)                   (100)
+RV end diastolic diameter            4.0 ± 0.74             3.7 ± 0.73            4.0 ± 0.81              4.0 ± 0.77
+mid (4Ch) (cm)                          (285)                   (229)                (144)                   (106)
+RV end diastolic diameter            5.3 ± 0.86             5.0 ± 0.80            5.3 ± 0.86              5.3 ± 0.88
+base (4Ch) (cm)                         (290)                   (241)                (146)                   (108)
+Left ventricular ejection            52.5 ± 7.15           54.4 ± 5.66            52.3 ± 7.20             53.1 ± 6.58
+fraction (%)                            (294)                   (234)                (148)                   (109)
+                                     2.5 ± 0.61             2.2 ± 0.62            2.4 ± 0.63              2.4 ± 0.76
+IVC diameter (cm)
+                                        (283)                   (234)                (141)                   (106)
+LVOT Doppler stroke                 63.0 ± 19.63                                 64.6 ± 20.06
+                                                        65.6 ± 18.88 (240)                            63.5 ± 18.26 (110)
+volume (mL)                             (280)                                        (144)
+                                     13.3 ± 3.82           13.7 ± 3.92            13.4 ± 3.63             13.6 ± 3.88
+RV TAPSE (mm)
+                                        (291)                   (242)                (145)                   (111)
+                                     25.7 ± 5.19           27.1 ± 6.19            25.5 ± 4.62             24.4 ± 5.43
+Mean PAP (mmHg)
+                                        (293)                   (242)                (148)                   (112)
+RV TAPSE/mean PAP                   0.54 ± 0.191                                 0.54 ± 0.176
+                                                        0.53 ± 0.200 (239)                            0.58 ± 0.217 (111)
+(mm/mmHg)                               (290)                                        (145)
+TR: tricuspid regurgitation; PISA: proximal isovelocity surface area; EROA: effective regurgitant orifice area; TV:
+tricuspid valve; CW: continuous wave; RA: right atrium; RV: right ventricular; IVC: inferior vena cava; LVOT: left
+ventricular outflow tract; PAP: pulmonary artery pressure.
+*
+ TR vena contracta width: At baseline, the largest TR vena contracta width was used. At follow-up, the sum of the
+smallest and largest maximum vena contracta widths from multiple jets was used.
+†
+    Continuous variables: mean ± standard deviation (total no.).
+
+      5. Adverse Events
+
+      The site-reported device- or procedure-related serious adverse events that occurred through 6 months are
+      presented in Table 27.
+
+
+
+
+                                                               48
+  Table 27. Site-Reported Device- or Procedure-Related Serious Adverse Events - mITT Population.
+
+                                                                   Device Group (N=294)
+                       Event                                 30 Days                      6 Months
+                                               No. Events       Event Rate*     No. Events      Event Rate*
+  Access-site hematoma                              7           2.0% (6/294)         7          2.0% (6/294)
+  Access-site injury                                1           0.3% (1/294)         1          0.3% (1/294)
+  Anemia                                            2           0.3% (1/294)         2          0.3% (1/294)
+  Atrial fibrillation/flutter                       0           0.0% (0/294)         1          0.3% (1/294)
+  Cardiogenic shock                                 1           0.3% (1/294)         1          0.3% (1/294)
+  Cellulitis                                        0           0.0% (0/294)         1          0.3% (1/294)
+  Chordal rupture                                   1           0.3% (1/294)         1          0.3% (1/294)
+  Constipation                                      1           0.3% (1/294)         1          0.3% (1/294)
+  Device embolization                               1           0.3% (1/294)         1          0.3% (1/294)
+  Gastrointestinal bleed                            4           1.4% (4/294)         4          1.4% (4/294)
+  Heart failure                                     2           0.7% (2/294)         8          2.0% (6/294)
+  Hematuria                                         1           0.3% (1/294)         1          0.3% (1/294)
+  Hypotension                                       1           0.3% (1/294)         1          0.3% (1/294)
+  Pneumonia                                         1           0.3% (1/294)         1          0.3% (1/294)
+  Pulmonary embolism                                1           0.3% (1/294)         1          0.3% (1/294)
+  Sepsis                                            1           0.3% (1/294)         1          0.3% (1/294)
+  Single leaflet device attachment                  3           1.0% (3/294)         5          1.7% (5/294)
+  Stroke                                            1           0.3% (1/294)         1          0.3% (1/294)
+  Supraventricular tachycardia                      1           0.3% (1/294)         1          0.3% (1/294)
+  Tricuspid leaflet tear                            1           0.3% (1/294)         1          0.3% (1/294)
+  Urinary retention                                 1           0.3% (1/294)         1          0.3% (1/294)
+  Varicose vein bleeding                            0           0.0% (0/294)         1          0.3% (1/294)
+  Worsening tricuspid regurgitation                 2           0.7% (2/294)         5          1.7% (5/294)
+  *
+   Categorical variables: % (no./total no.). Event rate was calculated as percentage of patients with an event
+  (no. of patients/total no. of patients). Patients may experience more than 1 event.
+
+
+6. Other Study Observations
+
+Patient Preference Survey Results
+
+A patient preference survey was administered at baseline to all patients participating in the CLASP II TR trial to
+understand the patient priorities for relief from TR symptoms and patient disease burden and experience. The
+responses to two ranking questions on activity and symptom importance are shown in Figure 27, where patients
+were asked to rank activities or symptoms on a scale of 1 to 6, with 1 being the “most important” and 6 being
+the “least important” activity or symptom to improve. Forty-eight percent (48.0%) of the patients ranked “caring
+for yourself” as the most important activity for improvement, and 43.0% of patients rated “shortness of breath”
+as the most important symptom to see improvement.
+
+
+
+                                                        49
+        A. Activity Importance
+
+
+
+
+        B. Symptom Importance
+
+
+
+
+       Figure 27. Patient Preference Survey Baseline Data - mITT Population.
+       A total of 440 of the 442 patients were included in the analysis. Two (2)
+       patients did not complete the survey.
+
+
+
+
+Procedural Data
+
+
+
+
+                                           50
+The general procedural data for the treatment group are summarized in Table 28.
+
+ Table 28. General Procedure Data – mITT Population.
+
+                                                                             Summary Statistics*
+                           Procedure Data
+                                                                                 (N=294)
+ General anesthesia                                                            100.0% (286/286)
+ Number of implanted devices
+     0                                                                           7.5% (22/294)
+     1                                                                          45.2% (133/294)
+     2                                                                          44.2% (130/294)
+     3                                                                           3.1% (9/294)
+ Number of devices implanted (for patients who had the
+                                                                                1.5 ± 0.56 (272)
+ device implanted)
+ Device model implanted
+     10000IS                                                                     1.0% (3/294)
+     10000ISM                                                                    7.8% (23/294)
+     20000IS                                                                     0.3% (1/294)
+     20000ISM                                                                   84.0% (247/294)
+ Total procedure time (min)     †
+                                                                              152.0 ± 73.00 (293)
+ Device time (min)‡                                                           122.9 ± 68.25 (286)
+ Independent clasping used                                                      77.9% (229/294)
+ Fluoroscopy duration (min)                                                    31.7 ± 22.23 (292)
+ Implant hospitalization length of stay (from procedure date)
+                                                                                1.9 ± 1.94 (294)
+ (days)
+ *
+     Categorical variables: % (no./total no.); continuous variables: mean ± standard deviation (total no.).
+ Total Procedure Time: from procedure start time (femoral vein puncture/skin incision) to femoral
+ †
+
+ vein access closure.
+ ‡
+     Device time: from PASCAL Implant System insertion to guide sheath or steerable guide removal.
+
+
+Association Between KCCQ-OSS Change and TR
+
+Post hoc analyses were performed to investigate the associations between KCCQ-OSS change and TR
+severity and between KCCQ-OSS change and TR severity change at 1 year. These analyses were
+conducted to provide evidence that the KCCQ-OSS improvement observed in the study was not solely
+the result of a placebo effect. The associations are shown in Figure 28. Lower TR severity and greater
+reduction in TR severity were generally associated with greater KCCQ-OSS improvement.
+
+
+
+
+                                                      51
+              A. KCCQ-OSS Change vs. TR Grade
+
+
+
+
+              B. KCCQ-OSS Change vs. TR Grade Change
+
+
+
+
+             Figure 28. Association between KCCQ Overall Summary
+             Score and TR at 1 Year – mITT Population. KCCQ-OSS:
+             Kansas City Cardiomyopathy Questionnaire overall summary
+             score; TR: tricuspid regurgitation. The error bars represent
+             standard deviations.
+
+
+Updated 1- and 2-Year Primary Endpoint Results
+
+During FDA’s PMA review, additional 1- and 2-year patient follow-ups were completed. The visit
+completion and study exits through 2 years are summarized in Table 29 for the data extraction
+performed on September 30, 2026. The updated 1- and 2-year primary endpoint results by the win
+ratio approach are shown in Figure 29 and Figure 30, respectively. The results of the individual
+components of the primary endpoint at 1 and 2 years are summarized in Table 30 and Table 31,
+
+
+                                           52
+respectively.
+
+  Table 29. Visit Completion and Study Exits Through 2 Years – mITT Population
+
+                                                            Summary Statistic*
+
+                                               Device Group                 Control Group
+                                                  (N=294)                        (N=148)
+
+  1-year visit completed                       84.4% (248/294)              77.7% (115/148)
+
+  2-year visit completed                       68.4% (201/294)               64.2% (95/148)
+
+  2-year non-death exits                       10.2% (30/294)                22.3% (33/148)
+  *
+   Categorical variables: % (no./total no.).
+
+
+
+
+Figure 29. Primary Endpoint Result at 1 Year by the Win Ratio Approach. RVAD: right ventricular
+assist device; HFH: heart failure hospitalization; KCCQ-OSS: Kansas City Cardiomyopathy
+Questionnaire overall summary score.
+
+
+
+
+                                                     53
+      Figure 30. Primary Endpoint Result at 2 Years by the Win Ratio Approach. RVAD: right ventricular
+      assist device; HFH: heart failure hospitalization; KCCQ-OSS: Kansas City Cardiomyopathy
+      Questionnaire overall summary score.
+
+
+
+
+Table 30. Results of the Primary Endpoint Components at 1 Year - mITT Population
+                                                                        Results*
+              Component                              Device Group                     Control Group
+                                                       (N=294)                           (N=148)
+All-cause mortality                               9.2% [6.4%, 13.2%]                5.9% [2.8%, 12.5%]
+  Cardiovascular mortality                         6.1% [3.9%, 9.6%]                4.7% [2.0%, 10.7%]
+Durable RVAD implantation or heart
+                                                   0.0% [0.0%, 1.2%]                0.0% [0.0%, 2.6%]
+transplant†
+Tricuspid valve surgery or tricuspid
+                                                  6.4% [4.0%, 10.2%]               17.5% [11.8%, 25.4%]
+intervention (elective or non-elective)
+Heart failure hospitalizations                   13.4% [9.9%, 18.0%]               14.2% [9.0%, 22.0%]
+
+
+                                                    54
+                                                                      Results*
+               Component                             Device Group                   Control Group
+                                                        (N=294)                         (N=148)
+  Annualized rate                                   0.22 [0.17, 0.29]              0.21 [0.14, 0.31]
+Change in KCCQ-OSS from baseline                  16.36 [13.80, 18.93]             5.06 [1.35, 8.77]
+Bayesian multiple imputations and inverse probability weighting (IPW) were applied as pre-specified.
+Results were aggregated across 1,000 imputations.
+RVAD: right ventricular assist device; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire overall
+summary score.
+*
+ Categorical variables: Weighted Kaplan-Meier estimated rate [95% CI] or weighted annualized rate [95%
+CI]; continuous variables: LS-means [95% CI] from linear regression model, weighted by IPW, with
+treatment as the covariate. Confidence intervals (CIs) are provided for information purposes only without
+multiplicity adjustment.
+†
+  No observed events of durable RVAD implantation or heart transplant: to represent uncertainty, CIs were
+calculated using the Rule of Three Method based on the number of patients at risk at 6 months.
+
+
+Table 31. Results of the Primary Endpoint Components at 2 Years - mITT Population
+                                                                      Results*
+               Component                           Device Group                     Control Group
+                                                     (N=294)                           (N=148)
+All-cause mortality                            19.0% [14.8%, 24.3%]              16.9% [10.9%, 25.8%]
+  Cardiovascular mortality                     15.0% [11.2%, 20.0%]              11.6% [6.6%, 20.0%]
+Durable RVAD implantation or heart
+                                                   0.0% [0.0%, 1.4%]              0.0% [0.0%, 3.0%]
+transplant†
+Tricuspid valve surgery or tricuspid
+                                                  9.3% [6.3%, 13.8%]            28.1% [21.0%, 36.9%]
+intervention (elective or non-elective)
+Heart failure hospitalizations                   20.7% [16.2%, 26.2%]           25.6% [18.3%, 35.2%]
+  Annualized rate                                   0.20 [0.16, 0.25]              0.22 [0.16, 0.29]
+Change in KCCQ-OSS from baseline at 1
+                                                  16.36 [13.80, 18.93]             5.06 [1.35, 8.77]
+year‡
+Bayesian multiple imputations and inverse probability weighting (IPW) were applied as pre-specified.
+Results were aggregated across 1,000 imputations.
+RVAD: right ventricular assist device; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire overall
+summary score.
+*
+ Categorical variables: Weighted Kaplan-Meier estimated rate [95% CI] or weighted annualized rate [95%
+CI]; continuous variables: LS-means [95% CI] from linear regression model, weighted by IPW, with
+treatment as the covariate. Confidence intervals (CIs) are provided for information purposes only without
+multiplicity adjustment.
+†
+  No observed events of durable RVAD implantation or heart transplant: to represent uncertainty, CIs were
+calculated using the Rule of Three Method based on the number of patients at risk at 6 months.
+‡
+  Change in KCCQ-OSS at 1 year was used in 2 year supportive analysis for the primary endpoint per
+statistical analysis plan.
+
+
+
+
+                                                   55
+7. Subgroup Analyses
+
+The primary endpoint results of the prespecified subgroup analyses by sex, age, and TR etiology are
+presented in Figure 31. The study was not specifically powered for any subgroup.
+
+
+
+
+Figure 31. Subgroup Analyses of Primary Endpoint by Sex, Age, and TR Etiology - mITT
+Population. Confidence intervals (CIs) are provided for information purposes only without
+multiplicity adjustment.
+
+
+
+The primary endpoint results by race are shown in Figure 32.
+
+
+
+
+Figure 32. Primary Endpoint Results by Race - mITT Population. Confidence intervals (CIs) are
+provided for information purposes only without multiplicity adjustment.
+
+
+
+
+                                               56
+     Figures
+
+
+
+
+1.   Sutures
+2.   Spacer
+3.   Actuation Wire
+4.   Clasps
+5.   Paddles
+
+
+
+
+Figure 1: Implant
+
+
+
+
+        57
+     Elongated                                                 Closed
+
+
+
+
+Leaflet-Capture-Ready                                      Leaflet-Captured
+
+
+                 Figure 2: Implant Paddle Configurations
+
+
+
+
+                                   58
+Note: Figure 3 is representative of both 20000IS and 20000ISM Implants.
+
+
+                           1.   Leaflets
+                           2.   Implant
+
+
+            Figure 3: Implant in Final Implanted Position
+
+
+
+
+                                 59
+    1.     Implant Catheter Handle
+    2.     Steerable Catheter Handle
+    3.     Implant Release Knob
+    4.     Suture Locks
+    5.     Paddle Knob
+    6.     Clasp Sliders
+    7.     Clasp Lock
+    8.     Flex Knob
+    9.     Implant Release Cover
+    10.    Clasp Setting Tool
+    11.    Flush Port Cap
+    12.    Steerable Catheter
+    13.    Implant Catheter
+    14.    Vented Cap
+         Figure 4: Implant System
+
+
+
+
+Figure 5: Guide Sheath and Introducer
+
+
+
+
+                    60
+         1.   Stabilizer
+         2.   Rail
+Figure 6: Stabilizer Rail System
+
+
+
+
+        Figure 7: Table
+
+
+
+
+               61
+            1.   ID 6.2 mm
+           Figure 8: Loader
+
+
+
+
+Figure 9: Edwards Reusable Rail System
+
+
+
+
+   Figure 10: Edwards Stabilizer Set
+
+
+
+
+                  62
+                       Symbol Legend
+
+
+English                    English               English
+
+
+Model Number               Keep away from        Non-pyrogenic
+                           sunlight
+
+
+Catalogue Number
+                           Keep dry              Non-DEHP
+
+Quantity
+
+
+                           Medical device        Use-by date
+Lot Number
+
+
+                           Single sterile
+Contents                   barrier system        Serial Number
+
+
+                           Consult
+Usable length                                    Authorized
+                           instructions for
+                           use on the website    representative in
+Do not re-use                                    the European
+                                                 Community/Europ
+                           Caution: Federal      ean Union
+                           (USA) law restricts
+                           this device to sale
+Caution                                          Manufacturer
+                           by or on the order
+                           of a physician.
+
+
+Consult                    Sterilized using      Date of
+instructions for           ethylene oxide        manufacture
+use or consult
+electronic                 Sterilized using
+instructions for                                 For use with size
+                           irradiation           44 mm Edwards
+use
+                                                 transcatheter heart
+                           Sterilized using      valve
+Do not use if              liquid chemical
+package is
+damaged and                                      For use with size
+consult                    Do not resterilize    48 mm Edwards
+instructions for                                 transcatheter heart
+use                                              valve
+
+
+Store in a cool, dry       Non-sterile           For use with size
+place                                            52 mm Edwards
+                                                 transcatheter heart
+                                                 valve
+
+
+
+                             63
+             English                                   English                             English
+
+
+             Temperature limit                         Recommended                         [Implant only] The
+                                                       guidewire size                      implant device had
+                                                                                           been determined
+                                                                                           to be
+                                                       Guidewire                           MRConditional
+             Exterior diameter                         compatibility                       when used under
+                                                                                           the conditions
+                                                       Size                                listed in the
+                                                                                           instructions.
+             Inner diameter
+                                                       Catheter shaft size                 MR Unsafe
+
+
+             Recommended                               Balloon diameter
+             guidewire length
+                                                       Balloon working                     Unique device
+                                                       length                              identifier
+
+
+Note: The labeling of this product may not contain every symbol depicted in this legend.
+
+
+
+
+                                                         64
+                                                                      2026-10
+                                                              10051562009 A
+                                                  © Copyright 2026, Edwards
+                                                             Lifesciences LLC
+                                                          All rights reserved.
+                   Telephone    +1.949.250.2500
+                                +1.800.424.3278
+                        FAX     +1.949.250.2525
+Edwards
+Lifesciences LLC
+One Edwards Way
+Irvine, CA 92614
+USA
+
+
+
+
+                           65
+For Internal Edwards Lifesciences Use Only.
+  For proofreading documentation only.
+
+
+
+   Title:                                 eIFU, PASCAL Precision SYS, EO Page 66
+                                          of 66
+
+   Label Item/Revision:                   10051562009/A
+
+   Visual Representation/Revision:        DOC-0586702/A
+
+   Drawing/Specification:                 N/A
+
+   English Master/Revision:               N/A
+
+   eIFU Visual Representation/Revision:   N/A
+
+   Refer to supporting material for
+   signatures.
+
+
+
+
+                              66
+
