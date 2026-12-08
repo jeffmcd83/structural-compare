@@ -27,3 +27,10 @@ Off-box backup of working files (CSVs, scripts, logs, STANDING_DECISIONS, PDF ma
 
 ## If the bot is gone
 The site keeps serving as-is from GitHub Pages. To maintain: clone this repo, restore working files from the backup repo into `/workspace/`, run the build + gate commands above (needs Python 3, openpyxl, playwright + Chrome).
+
+## 2026-12-07 v1.3.3 — Cross-guide layout + legal footer (Jeff, UI only; data = pass sh32 unchanged, only the built date moved to 2026-12-07)
+- **Shared block** `<!-- XG-SHARED:BEGIN v1 (2026-12-07) … XG-SHARED:END -->` is byte-identical in all five guides (CRM, EP, Coronary, Structural Heart, Endovascular). It holds: full-width layout CSS (`main` width/max-width 100%, page padding 14px, 6px at ≤700px; `body{overflow-x:hidden}`; table wrapper `.xg-tw` overflow-x auto; sticky first Attribute column; device columns min-width 240px), the legal footer ("Catalog Verified: December 2026", Terms of Use, Privacy Policy, © line, Disclaimer), and the Terms of Use / Privacy Policy `<dialog>` modals (Esc, Close button, focus returns to the link, `#terms` / `#privacy` deep links). Edit it in all five repos together (master copy: `/workspace/xguide-layout/shared/xg_shared.html`, re-inject with `/workspace/xguide-layout/reinject.py`).
+- **`FEATURES.altViews:false`** = one full-width Table view only: the View dropdown is hidden and Compact/Stacked are not reachable (old `&v=c|s` links fall back to Table); all Compact/Stacked code is kept. Flip to `true` in the source template, rebuild, release to restore the dropdown and the old phone default (Compact <600px).
+- No device data, dropdown options or filter logic changed.
+- Structural: flag `const FEATURES={altViews:false};` at the top of the main script in `app/template.html` (line 173); it also sets `--dcw` (240px device columns; 165px when altViews is on) used by the Table min-width. Wrapper `.wrap.xg-tw#cmp`. `tools/tview.py` still exercises all three views; run it only with altViews on. Released straight to root on Jeff's cross-guide request (preview = root).
+- Rollback: see ROLLBACK.md (v1.3.3 entry).
