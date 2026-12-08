@@ -2,6 +2,15 @@
 Live: https://sh.cardiocrossreference.com  (preview: https://sh.cardiocrossreference.com/preview/). GitHub Pages source is branch gh-pages, folder /. Cloudflare auto-deploys that branch. github.io remains up but must not be used in regenerated pages.
 Written 2026-10-14; hosting note updated 2026-12-06.
 
+## STANDING DEPLOYMENT RULE (Jeff, 2026-12-07)
+
+> STANDING DEPLOYMENT RULE (ALL 5 REPOS: crm, ep, coronary, structural, endovascular):
+> - Never push or merge changes directly to `main` (live) unless I explicitly say "push live" or "merge to main" in that turn.
+> - Always stage code, rule, and data updates on a feature branch or `/preview/` first, summarize the exact changes and row counts, and wait for my explicit go-ahead before deploying to production.
+> - Record this rule in `HANDOFF.md` across all five repositories.
+
+- This rule wins over any older note in this file or in release scripts that allows going live without Jeff's explicit "push live" / "merge to main".
+
 ## How it's built
 - **Source data:** this repo (`/workspace/structural-specs`): verified CSVs, `sources/`, `FILL_LOG.md`, `SOURCES.md`, `STANDING_DECISIONS.md`, `provenance.json`.
 - **Build:** `python3 build_master.py && python3 app/build.py` writes the preview build to `site/preview/` (index.html, data/, sw.js, manifest.webmanifest).
