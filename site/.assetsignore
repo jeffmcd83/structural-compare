@@ -1,0 +1,8 @@
+# Cloudflare Workers static assets: files listed here are NOT uploaded/served (they stay in the repo / build).
+# Jeff 2026-12-08 staged on ai/hide-wrangler - NOT live until Jeff says "push live".
+# Hides the config/ignore files that Cloudflare Workers Builds writes into the assets dir. Do NOT add UI files
+# (index.html, data/, sw.js, manifest.webmanifest, favicon.svg, icons/, preview/).
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.gitignore
