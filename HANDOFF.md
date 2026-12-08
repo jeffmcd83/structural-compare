@@ -34,3 +34,7 @@ The site keeps serving as-is from GitHub Pages. To maintain: clone this repo, re
 - No device data, dropdown options or filter logic changed.
 - Structural: flag `const FEATURES={altViews:false};` at the top of the main script in `app/template.html` (line 173); it also sets `--dcw` (240px device columns; 165px when altViews is on) used by the Table min-width. Wrapper `.wrap.xg-tw#cmp`. `tools/tview.py` still exercises all three views; run it only with altViews on. Released straight to root on Jeff's cross-guide request (preview = root).
 - Rollback: see ROLLBACK.md (v1.3.3 entry).
+
+## 2026-12-07 — Privacy Policy wording softened (Jeff: "Yes soften.")
+- Shared block (all five guides, identical) Privacy Policy updated to be accurate today: the sites currently have no accounts or logins and collect no personal data, set no cookies, and use only privacy-friendly, cookie-free performance analytics (Cloudflare Web Analytics). Future accounts/team access would collect only minimal account/subscription data (e.g. email). Unchanged: no patient PHI/HIPAA data; does not sell personal information. Terms of Use and footer text unchanged.
+- Source of the block: `/workspace/xguide-layout/shared/xg_shared.html` → `python3 /workspace/xguide-layout/reinject.py`. Previous block backup: `/workspace/xguide-layout/shared/xg_shared.pre-softprivacy.html`.
